@@ -2065,5 +2065,44 @@
     ],
     "id": 83,
     "generated": true
+  },
+  {
+    "trend": "Euclid telescope discovers its first comet",
+    "category": "Space",
+    "hook": "Everything you can see, even Euclid's new comet, is only 5% of the universe.",
+    "beats": [
+      "Stars, planets, comets and people are all ordinary matter, about 5% of the universe.",
+      "Roughly 27% is dark matter. We can't see it, but its gravity holds galaxies together.",
+      "About 68% is dark energy, which pushes space apart. Euclid is mapping both."
+    ],
+    "stat": {
+      "big": "95%",
+      "label": "of the universe is dark"
+    },
+    "question": "What do you think dark matter is?",
+    "title": "Euclid Found a Comet, But 95% of the Universe Is Hidden",
+    "tags": [
+      "euclid",
+      "darkmatter",
+      "universe",
+      "space"
+    ],
+    "source": "NASA Science and ESA Euclid mission pages",
+    "emoji": [
+      "🌌",
+      "🪐",
+      "👻",
+      "💥",
+      "🤔"
+    ],
+    "footage": [
+      "galaxy deep space",
+      "planets stars space",
+      "galaxy cluster stars",
+      "nebula expanding space",
+      "night sky stars"
+    ],
+    "id": 84,
+    "generated": true
   }
 ]
