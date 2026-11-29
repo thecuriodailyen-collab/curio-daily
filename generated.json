@@ -2104,5 +2104,44 @@
     ],
     "id": 84,
     "generated": true
+  },
+  {
+    "trend": "NASA space crop garden launching to space station",
+    "category": "Space",
+    "hook": "Astronauts grow lettuce in space, where water floats away from the roots.",
+    "beats": [
+      "Without gravity, water doesn't soak down. It clings together in floating blobs.",
+      "NASA's Veggie garden uses little pillows of clay that wick water to the roots.",
+      "Red and blue LEDs feed the plants, so the whole garden glows pink."
+    ],
+    "stat": {
+      "big": "2015",
+      "label": "First space lettuce eaten"
+    },
+    "question": "Would you eat salad grown in space?",
+    "title": "How Astronauts Grow Salad Where Water Floats",
+    "tags": [
+      "space",
+      "plants",
+      "nasa",
+      "cygnus"
+    ],
+    "source": "NASA – Veggie Plant Growth System (nasa.gov)",
+    "emoji": [
+      "🥬",
+      "💧",
+      "🌱",
+      "💡",
+      "🚀"
+    ],
+    "footage": [
+      "lettuce plants growing",
+      "water droplet floating",
+      "green seedlings roots",
+      "purple led lights",
+      "space station orbit"
+    ],
+    "id": 85,
+    "generated": true
   }
 ]
