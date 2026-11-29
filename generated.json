@@ -2143,5 +2143,44 @@
     ],
     "id": 85,
     "generated": true
+  },
+  {
+    "trend": "Cygnus cargo ship launching to space station",
+    "category": "Geography",
+    "hook": "Today's space cargo ship will burn up near Earth's loneliest spot, 1,670 miles from land.",
+    "beats": [
+      "Cyber Monday boxes get delivered, but space cargo ships end their trip as trash trucks.",
+      "Cygnus fills with garbage, then burns up on re-entry over the empty South Pacific.",
+      "That spot is Point Nemo, the ocean point farthest from any land, with 260-plus spacecraft sunk there."
+    ],
+    "stat": {
+      "big": "1,670 mi",
+      "label": "to the nearest land"
+    },
+    "question": "Would you want to visit Point Nemo?",
+    "title": "Space Cargo Ships Die at Earth's Loneliest Spot",
+    "tags": [
+      "space",
+      "cygnus",
+      "pointnemo",
+      "cybermonday"
+    ],
+    "source": "NOAA Ocean Exploration and NASA",
+    "emoji": [
+      "🚀",
+      "📦",
+      "🔥",
+      "🌊",
+      "🤔"
+    ],
+    "footage": [
+      "rocket launch",
+      "cargo boxes conveyor",
+      "spacecraft reentry fire",
+      "ocean aerial waves",
+      "sailboat open ocean"
+    ],
+    "id": 86,
+    "generated": true
   }
 ]
