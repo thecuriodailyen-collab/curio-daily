@@ -2182,5 +2182,44 @@
     ],
     "id": 86,
     "generated": true
+  },
+  {
+    "trend": "Winter solstice and December night sky",
+    "category": "Science",
+    "hook": "Earth is closest to the Sun right in the middle of winter.",
+    "beats": [
+      "Seasons come from Earth's 23.5-degree tilt, not from how far we are from the Sun.",
+      "In early January Earth is about 91.4 million miles away. In July, about 94.5 million.",
+      "The tilt gives the Northern Hemisphere slanted, weaker sunlight in December, so winter arrives even when we're closest."
+    ],
+    "stat": {
+      "big": "3M miles",
+      "label": "Extra distance in July"
+    },
+    "question": "Did you think summer meant closer to the Sun?",
+    "title": "Earth Is Closest to the Sun in Winter",
+    "tags": [
+      "solstice",
+      "earth",
+      "seasons",
+      "sun"
+    ],
+    "source": "NASA Science (Earth's orbit and seasons) and Britannica",
+    "emoji": [
+      "❄️",
+      "🌍",
+      "📏",
+      "☀️",
+      "🤔"
+    ],
+    "footage": [
+      "snowy winter landscape",
+      "earth rotating space",
+      "sun glowing space",
+      "sunlight winter trees",
+      "snow falling sunset"
+    ],
+    "id": 87,
+    "generated": true
   }
 ]
