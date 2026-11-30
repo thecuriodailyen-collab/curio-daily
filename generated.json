@@ -2221,5 +2221,44 @@
     ],
     "id": 87,
     "generated": true
+  },
+  {
+    "trend": "Dune: Part Three desert epic premieres",
+    "category": "Nature",
+    "hook": "Dune's desert feeds a rainforest: the Sahara's dust crosses the ocean to the Amazon.",
+    "beats": [
+      "Strong winds lift Saharan dust, much of it from an ancient dried-up lakebed in Chad.",
+      "About 27.7 million tons of that dust land on the Amazon every year.",
+      "The dust carries phosphorus, which the rain-soaked Amazon loses and needs to keep growing."
+    ],
+    "stat": {
+      "big": "27.7M tons",
+      "label": "Sahara dust to Amazon yearly"
+    },
+    "question": "Which desert would you want to visit?",
+    "title": "The Desert Dust That Feeds the Amazon Rainforest",
+    "tags": [
+      "dune",
+      "desert",
+      "amazon",
+      "sahara"
+    ],
+    "source": "NASA Science / NASA Goddard (CALIPSO study, Geophysical Research Letters, 2015)",
+    "emoji": [
+      "🏜️",
+      "🌬️",
+      "🌎",
+      "🌳",
+      "🤔"
+    ],
+    "footage": [
+      "desert sand dunes",
+      "wind blowing sand",
+      "aerial ocean clouds",
+      "amazon rainforest aerial",
+      "desert sunset"
+    ],
+    "id": 88,
+    "generated": true
   }
 ]
