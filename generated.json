@@ -2260,5 +2260,44 @@
     ],
     "id": 88,
     "generated": true
+  },
+  {
+    "trend": "Moon meets Mars, Jupiter, Venus before dawn",
+    "category": "Space",
+    "hook": "This week's bright planets barely twinkle, but stars always do. Here's why.",
+    "beats": [
+      "Stars are so far away that each one is a single point of light.",
+      "Our shifting air bends that tiny beam, so it flickers. Planets look like tiny discs.",
+      "A planet's disc is many beams averaged together, so it shines steadily. In space, even stars stop twinkling."
+    ],
+    "stat": {
+      "big": "0",
+      "label": "twinkles in space"
+    },
+    "question": "Have you spotted a planet this week?",
+    "title": "Why Stars Twinkle But Planets Don't",
+    "tags": [
+      "planets",
+      "stars",
+      "stargazing",
+      "morningsky"
+    ],
+    "source": "NASA Space Place: Why do stars twinkle?",
+    "emoji": [
+      "✨",
+      "⭐",
+      "🌫️",
+      "🪐",
+      "🔭"
+    ],
+    "footage": [
+      "twinkling stars night",
+      "starry sky timelapse",
+      "atmosphere horizon earth",
+      "planet jupiter space",
+      "telescope stargazing"
+    ],
+    "id": 89,
+    "generated": true
   }
 ]
