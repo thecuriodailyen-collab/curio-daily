@@ -2338,5 +2338,44 @@
     ],
     "id": 90,
     "generated": true
+  },
+  {
+    "trend": "Parker Solar Probe's 30th close pass by the Sun",
+    "category": "Space",
+    "hook": "NASA just flew a probe past the Sun, and it stays room-temperature.",
+    "beats": [
+      "The Sun's outer atmosphere, the corona, is hotter than a million degrees Fahrenheit.",
+      "But the corona is so thin that few particles hit the probe and pass on heat.",
+      "A 4.5-inch carbon foam shield takes 2,500°F. Instruments behind it stay near 85°F."
+    ],
+    "stat": {
+      "big": "85°F",
+      "label": "Temperature behind the heat shield"
+    },
+    "question": "Would you ride a spacecraft this close to the Sun?",
+    "title": "The Probe That Flies Through the Sun's Atmosphere and Survives",
+    "tags": [
+      "space",
+      "sun",
+      "parkersolarprobe",
+      "nasa"
+    ],
+    "source": "NASA Science: 10 Things to Know About Parker Solar Probe",
+    "emoji": [
+      "☀️",
+      "🔥",
+      "🛡️",
+      "🌡️",
+      "🚀"
+    ],
+    "footage": [
+      "sun solar flare",
+      "fire flames dark",
+      "spacecraft satellite orbit",
+      "hot oven interior",
+      "rocket launch"
+    ],
+    "id": 91,
+    "generated": true
   }
 ]
