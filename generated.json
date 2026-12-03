@@ -2299,5 +2299,44 @@
     ],
     "id": 89,
     "generated": true
+  },
+  {
+    "trend": "Earliest sunset of the year this week",
+    "category": "Science",
+    "hook": "This week has the earliest sunset of the year, not the winter solstice.",
+    "beats": [
+      "Around December 8, sunsets stop getting earlier in much of the US and Canada.",
+      "Earth's tilted axis and oval orbit make the Sun drift later against our clocks.",
+      "Mornings keep getting darker until early January, so the latest sunrise comes after the solstice."
+    ],
+    "stat": {
+      "big": "2 weeks",
+      "label": "before the solstice"
+    },
+    "question": "What time does the sun set where you live?",
+    "title": "The Earliest Sunset Isn't on the Shortest Day",
+    "tags": [
+      "sunset",
+      "winter",
+      "solstice",
+      "earliestsunset"
+    ],
+    "source": "timeanddate.com (Equation of Time) and U.S. Naval Observatory data",
+    "emoji": [
+      "🌇",
+      "🌍",
+      "⏰",
+      "🌅",
+      "❓"
+    ],
+    "footage": [
+      "winter sunset sky",
+      "earth globe spinning",
+      "sundial shadow",
+      "sunrise winter morning",
+      "city skyline dusk"
+    ],
+    "id": 90,
+    "generated": true
   }
 ]
