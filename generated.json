@@ -2377,5 +2377,44 @@
     ],
     "id": 91,
     "generated": true
+  },
+  {
+    "trend": "Christmas season and reindeer everywhere",
+    "category": "Animals",
+    "hook": "Santa's reindeer have eyes that turn from gold to deep blue every winter.",
+    "beats": [
+      "Inside a reindeer's eye is a mirror layer. In summer it glows gold, like in many mammals.",
+      "In the dark Arctic winter, that layer squeezes together and reflects deep blue light instead.",
+      "The blue mirror makes their eyes about 1,000 times more sensitive to light, which helps them spot wolves."
+    ],
+    "stat": {
+      "big": "1,000x",
+      "label": "more light-sensitive in winter"
+    },
+    "question": "Did you know reindeer eyes change color?",
+    "title": "Reindeer Eyes Turn Blue in Winter",
+    "tags": [
+      "reindeer",
+      "christmas",
+      "animals",
+      "winter"
+    ],
+    "source": "University College London / Proceedings of the Royal Society B (2013)",
+    "emoji": [
+      "🦌",
+      "👁️",
+      "🌞",
+      "❄️",
+      "🤔"
+    ],
+    "footage": [
+      "reindeer snow",
+      "animal eye closeup",
+      "arctic summer sunlight",
+      "arctic winter twilight",
+      "reindeer herd winter"
+    ],
+    "id": 92,
+    "generated": true
   }
 ]
