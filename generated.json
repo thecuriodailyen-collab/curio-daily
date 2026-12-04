@@ -2416,5 +2416,44 @@
     ],
     "id": 92,
     "generated": true
+  },
+  {
+    "trend": "Europa Clipper's Earth flyby this week",
+    "category": "Space",
+    "hook": "Europa Clipper just swung past Earth, and its solar wings are longer than a basketball court.",
+    "beats": [
+      "Jupiter is five times farther from the Sun, so its sunlight is only 3 to 4% as strong.",
+      "To catch enough light, NASA built the biggest solar arrays it has ever flown on a planetary mission.",
+      "Spread out, they span over 100 feet, yet make only about 700 watts, like a coffee maker."
+    ],
+    "stat": {
+      "big": "100+ ft",
+      "label": "Wingspan, longer than a basketball court"
+    },
+    "question": "Would you take a trip to Jupiter's icy moon?",
+    "title": "The Jupiter Probe With Wings Bigger Than a Basketball Court",
+    "tags": [
+      "space",
+      "europaclipper",
+      "jupiter",
+      "nasa"
+    ],
+    "source": "NASA Science / NASA JPL (Europa Clipper mission)",
+    "emoji": [
+      "🛰️",
+      "☀️",
+      "🔋",
+      "🏀",
+      "🧊"
+    ],
+    "footage": [
+      "spacecraft solar panels",
+      "sun in space",
+      "jupiter planet",
+      "basketball court",
+      "ice moon surface"
+    ],
+    "id": 93,
+    "generated": true
   }
 ]
