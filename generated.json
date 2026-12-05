@@ -2455,5 +2455,44 @@
     ],
     "id": 93,
     "generated": true
+  },
+  {
+    "trend": "Tardigrades could survive 1,000 years on Mars",
+    "category": "Animals",
+    "hook": "This microscopic animal survived open space, and now scientists are testing it on Mars.",
+    "beats": [
+      "When tardigrades dry out, they curl into a tiny ball called a tun and almost stop living.",
+      "In 2007, a European Space Agency mission left some in open space for ten days. Many survived.",
+      "Back on Earth, those tuns also handle huge radiation doses that would be deadly to people."
+    ],
+    "stat": {
+      "big": "10 days",
+      "label": "in open space, and survived"
+    },
+    "question": "Would you bring a tardigrade to Mars?",
+    "title": "The Tiny Animal That Survived Open Space",
+    "tags": [
+      "tardigrade",
+      "mars",
+      "space",
+      "animals"
+    ],
+    "source": "European Space Agency (2007 FOTON-M3 experiment); Penn State, Astrobiology study (Nov 2026)",
+    "emoji": [
+      "🐻",
+      "💧",
+      "🚀",
+      "☢️",
+      "🪐"
+    ],
+    "footage": [
+      "microscope tiny organism",
+      "dry cracked soil",
+      "rocket launch space",
+      "earth from orbit",
+      "mars red surface"
+    ],
+    "id": 94,
+    "generated": true
   }
 ]
