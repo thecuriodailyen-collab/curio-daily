@@ -2494,5 +2494,44 @@
     ],
     "id": 94,
     "generated": true
+  },
+  {
+    "trend": "NASA December skywatching: Winter Triangle and Orion",
+    "category": "Space",
+    "hook": "Orion's red star Betelgeuse is so big, it would swallow Mars.",
+    "beats": [
+      "Betelgeuse is a red supergiant, over 700 times wider than our Sun.",
+      "Put it where the Sun is, and its edge would stretch out near Jupiter.",
+      "Hubble took the first direct picture of another star's surface in 1995. It was Betelgeuse."
+    ],
+    "stat": {
+      "big": "700x+",
+      "label": "wider than our Sun"
+    },
+    "question": "Have you spotted Orion's red shoulder star yet?",
+    "title": "The Star in Orion That Could Swallow Mars",
+    "tags": [
+      "betelgeuse",
+      "orion",
+      "stargazing",
+      "wintertriangle"
+    ],
+    "source": "NASA Hubble / NASA Astronomy Picture of the Day",
+    "emoji": [
+      "⭐",
+      "🔴",
+      "☀️",
+      "🔭",
+      "🌌"
+    ],
+    "footage": [
+      "orion constellation night",
+      "red star space",
+      "sun solar flare",
+      "telescope night sky",
+      "stargazing winter night"
+    ],
+    "id": 95,
+    "generated": true
   }
 ]
