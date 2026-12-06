@@ -2533,5 +2533,44 @@
     ],
     "id": 95,
     "generated": true
+  },
+  {
+    "trend": "NASA's Roman telescope reveals first images Monday",
+    "category": "Space",
+    "hook": "Monday's Roman telescope images come from a gravity parking spot a million miles away.",
+    "beats": [
+      "Earth and the Sun pull together at a point called L2, about a million miles away.",
+      "A spacecraft there moves around the Sun in step with Earth, using very little fuel.",
+      "The Sun, Earth and Moon stay on one side, keeping the telescope cool with a clear view."
+    ],
+    "stat": {
+      "big": "1M miles",
+      "label": "Roman's distance from Earth"
+    },
+    "question": "What would you point Roman at first?",
+    "title": "Roman Telescope Parks at a Gravity Sweet Spot",
+    "tags": [
+      "space",
+      "roman",
+      "telescope",
+      "gravity"
+    ],
+    "source": "NASA (Nancy Grace Roman Space Telescope and Lagrange points pages)",
+    "emoji": [
+      "🔭",
+      "🌍",
+      "🛰️",
+      "❄️",
+      "🤔"
+    ],
+    "footage": [
+      "space telescope",
+      "earth from space",
+      "satellite orbiting earth",
+      "sun in space",
+      "milky way galaxy"
+    ],
+    "id": 96,
+    "generated": true
   }
 ]
