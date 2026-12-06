@@ -2572,5 +2572,44 @@
     ],
     "id": 96,
     "generated": true
+  },
+  {
+    "trend": "Bomb cyclone hitting Eastern Canada this weekend",
+    "category": "Science",
+    "hook": "A 'bomb cyclone' is a storm whose pressure plunges 24 millibars in a day.",
+    "beats": [
+      "Meteorologists call it bombogenesis: air pressure falling at least 24 millibars within 24 hours.",
+      "Lower pressure pulls air inward faster, so winds spin up and the storm strengthens quickly.",
+      "The threshold is set for 60 degrees north and scales down for places farther south."
+    ],
+    "stat": {
+      "big": "24 mb",
+      "label": "pressure drop in 24 hours"
+    },
+    "question": "Have you ever lived through a bomb cyclone?",
+    "title": "Why a Bomb Cyclone Is Named After a Bomb",
+    "tags": [
+      "weather",
+      "cyclone",
+      "storm",
+      "bombcyclone"
+    ],
+    "source": "NOAA National Weather Service / National Ocean Service",
+    "emoji": [
+      "🌀",
+      "📉",
+      "💨",
+      "🌎",
+      "❄️"
+    ],
+    "footage": [
+      "storm clouds swirling",
+      "barometer needle",
+      "wind blowing trees",
+      "weather satellite earth",
+      "snow storm street"
+    ],
+    "id": 97,
+    "generated": true
   }
 ]
