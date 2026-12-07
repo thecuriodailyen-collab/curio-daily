@@ -2611,5 +2611,44 @@
     ],
     "id": 97,
     "generated": true
+  },
+  {
+    "trend": "Blue Marble photo's anniversary, Artemis III prep",
+    "category": "Space",
+    "hook": "Earth's most famous photo, the Blue Marble, was taken upside down 54 years ago today.",
+    "beats": [
+      "Apollo 17's crew shot it on December 7, 1972, while flying toward the Moon.",
+      "In the original frame, Antarctica sat at the top and Africa lay sideways.",
+      "NASA flipped it to match maps, with north up. It's one of the most copied images ever."
+    ],
+    "stat": {
+      "big": "18,300 mi",
+      "label": "Distance from Earth when photographed"
+    },
+    "question": "Which way up does Earth look right to you?",
+    "title": "The Famous Blue Marble Photo Was Taken Upside Down",
+    "tags": [
+      "bluemarble",
+      "apollo",
+      "earth",
+      "anniversary"
+    ],
+    "source": "NASA (Apollo 17 image AS17-148-22727, NASA Earth Observatory)",
+    "emoji": [
+      "🌍",
+      "🚀",
+      "🧭",
+      "🔄",
+      "🤔"
+    ],
+    "footage": [
+      "earth from space",
+      "rocket launch night",
+      "antarctica ice aerial",
+      "world map globe",
+      "astronaut spacecraft window"
+    ],
+    "id": 98,
+    "generated": true
   }
 ]
