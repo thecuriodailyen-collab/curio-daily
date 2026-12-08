@@ -2689,5 +2689,44 @@
     ],
     "id": 99,
     "generated": true
+  },
+  {
+    "trend": "Dune: Part Three opens December 18",
+    "category": "Geography",
+    "hook": "Dune's desert planet? Earth's biggest desert is actually covered in ice.",
+    "beats": [
+      "A desert isn't about heat. It's any place with under 10 inches of yearly precipitation.",
+      "Antarctica's icy interior gets only about 2 inches of snow-water a year, so it counts as a desert.",
+      "At roughly 5.5 million square miles, it beats the Sahara, which covers about 3.5 million."
+    ],
+    "stat": {
+      "big": "5.5M mi²",
+      "label": "Antarctica, Earth's largest desert"
+    },
+    "question": "Would you visit Arrakis or Antarctica?",
+    "title": "Dune's Desert Planet? Earth's Biggest Desert Is Ice",
+    "tags": [
+      "dune",
+      "desert",
+      "antarctica",
+      "geography"
+    ],
+    "source": "Encyclopaedia Britannica / U.S. National Snow and Ice Data Center (NSIDC)",
+    "emoji": [
+      "🏜️",
+      "💧",
+      "🧊",
+      "🌍",
+      "🪐"
+    ],
+    "footage": [
+      "desert sand dunes",
+      "dry cracked ground",
+      "antarctica ice snow",
+      "sahara desert aerial",
+      "starry desert night"
+    ],
+    "id": 100,
+    "generated": true
   }
 ]
