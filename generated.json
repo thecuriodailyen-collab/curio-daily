@@ -2650,5 +2650,44 @@
     ],
     "id": 98,
     "generated": true
+  },
+  {
+    "trend": "Astronaut runs marathon aboard space station",
+    "category": "Space",
+    "hook": "An astronaut just ran a marathon in space, and the station flew 66,000 miles.",
+    "beats": [
+      "The station moves about 17,500 miles per hour, so it circles Earth roughly every 90 minutes.",
+      "His 3 hours 47 minute race meant about 2.5 laps around the planet, running in place.",
+      "A harness and bungee cords pull him onto the treadmill, or he would float off."
+    ],
+    "stat": {
+      "big": "66,000 mi",
+      "label": "Station distance during his marathon"
+    },
+    "question": "Would you run a marathon in space?",
+    "title": "He Ran a Marathon in Space and Traveled 66,000 Miles",
+    "tags": [
+      "space",
+      "marathon",
+      "astronaut",
+      "treadmill"
+    ],
+    "source": "NASA (International Space Station facts); Smithsonian Magazine on Anil Menon's marathon",
+    "emoji": [
+      "🏃",
+      "🛰️",
+      "🌍",
+      "🪢",
+      "❓"
+    ],
+    "footage": [
+      "treadmill running",
+      "space station orbit",
+      "earth from space",
+      "bungee cord harness",
+      "marathon runners crowd"
+    ],
+    "id": 99,
+    "generated": true
   }
 ]
