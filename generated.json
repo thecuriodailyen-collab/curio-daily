@@ -2767,5 +2767,44 @@
     ],
     "id": 101,
     "generated": true
+  },
+  {
+    "trend": "Earth's temporary mini-moon 2026 QQ8 just left",
+    "category": "Space",
+    "hook": "Earth had a tiny second moon for seven months. It just left.",
+    "beats": [
+      "Earth's gravity can briefly capture small asteroids, and they circle us for months before escaping.",
+      "This one, 2026 QQ8, is only about 6 feet wide. Earlier visitors included 2006 RH120 and 2020 CD3.",
+      "Experts say Earth probably has one at any time, but they're too tiny and dim to notice."
+    ],
+    "stat": {
+      "big": "6 feet",
+      "label": "Size of Earth's mini-moon"
+    },
+    "question": "Would you stay up to spot a mini-moon?",
+    "title": "Earth Had a Second Moon This Year. It Just Left",
+    "tags": [
+      "space",
+      "minimoon",
+      "asteroid",
+      "earth"
+    ],
+    "source": "Space.com and the IAU Minor Planet Center (2026 QQ8 reports)",
+    "emoji": [
+      "🌍",
+      "🪨",
+      "🛰️",
+      "🔭",
+      "🌙"
+    ],
+    "footage": [
+      "earth from space",
+      "asteroid in space",
+      "moon orbiting earth",
+      "telescope night sky",
+      "full moon night"
+    ],
+    "id": 102,
+    "generated": true
   }
 ]
