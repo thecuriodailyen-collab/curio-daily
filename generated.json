@@ -2728,5 +2728,44 @@
     ],
     "id": 100,
     "generated": true
+  },
+  {
+    "trend": "NASA Roman telescope's first Orion Nebula image",
+    "category": "Space",
+    "hook": "That fuzzy 'star' in Orion's sword is actually a nursery birthing stars.",
+    "beats": [
+      "It's the Orion Nebula, a huge cloud of gas and dust about 1,500 light-years away.",
+      "It's the closest large star-forming region to Earth, so you can spot it without a telescope.",
+      "NASA's new Roman telescope just imaged it in about 10 hours, a job that once took weeks."
+    ],
+    "stat": {
+      "big": "1,500 ly",
+      "label": "distance to nearest star nursery"
+    },
+    "question": "Have you ever spotted it in the night sky?",
+    "title": "The Fuzzy 'Star' in Orion Is Really a Star Nursery",
+    "tags": [
+      "roman",
+      "orion",
+      "nebula",
+      "stargazing"
+    ],
+    "source": "NASA Science (Messier 42 / Roman Orion Nebula release, Dec 7, 2026)",
+    "emoji": [
+      "✨",
+      "☁️",
+      "👀",
+      "🔭",
+      "🌌"
+    ],
+    "footage": [
+      "orion nebula",
+      "colorful nebula space",
+      "night sky stars",
+      "space telescope",
+      "person stargazing night"
+    ],
+    "id": 101,
+    "generated": true
   }
 ]
