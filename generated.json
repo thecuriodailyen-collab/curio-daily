@@ -2806,5 +2806,44 @@
     ],
     "id": 102,
     "generated": true
+  },
+  {
+    "trend": "NASA Roman Telescope's first images",
+    "category": "Space",
+    "hook": "Those spiky stars in NASA's new Roman photos aren't real. Stars have no spikes.",
+    "beats": [
+      "Starlight bends around the thin struts that hold up the telescope's small secondary mirror.",
+      "Each strut adds a pair of spikes. Hubble's stars show 4 and Webb's show 8.",
+      "Roman has six struts, so its bright stars show 12 spikes. They work like a fingerprint."
+    ],
+    "stat": {
+      "big": "12",
+      "label": "spikes on Roman's bright stars"
+    },
+    "question": "Which telescope's star spikes do you like best?",
+    "title": "The Spiky Stars in NASA's New Photos Aren't Real",
+    "tags": [
+      "roman",
+      "telescope",
+      "stars",
+      "nasa"
+    ],
+    "source": "NASA / STScI (Webb diffraction spikes explainer; Roman First Images)",
+    "emoji": [
+      "✨",
+      "🔭",
+      "🔦",
+      "🔢",
+      "🤔"
+    ],
+    "footage": [
+      "star field night sky",
+      "telescope mirror observatory",
+      "light beam prism",
+      "starry galaxy timelapse",
+      "milky way night"
+    ],
+    "id": 103,
+    "generated": true
   }
 ]
