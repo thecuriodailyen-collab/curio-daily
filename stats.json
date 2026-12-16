@@ -1,0 +1,1733 @@
+{
+ "videos": {
+  "1_2026-11-01": {
+   "id": 1,
+   "title": "A Day on Venus Is Longer Than Its Year",
+   "category": "Space",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 88,
+      "likes": 3,
+      "comments": 1,
+      "duration": "PT23S"
+     }
+    }
+   }
+  },
+  "2_2026-11-01": {
+   "id": 2,
+   "title": "Octopuses Have 3 Hearts and Blue Blood",
+   "category": "Animals",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 153,
+      "likes": 5,
+      "comments": 0,
+      "duration": "PT23S"
+     }
+    }
+   }
+  },
+  "3_2026-11-01": {
+   "id": 3,
+   "title": "Cleopatra Is Closer to Us Than to the Pyramids",
+   "category": "History",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 88,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "4_2026-11-01": {
+   "id": 4,
+   "title": "You're Taller in the Morning. Here's Why",
+   "category": "Human Body",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 11,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT20S"
+     }
+    }
+   }
+  },
+  "5_2026-11-01": {
+   "id": 5,
+   "title": "Honey That Never Goes Bad",
+   "category": "Science",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 335,
+      "likes": 8,
+      "comments": 0,
+      "duration": "PT24S"
+     }
+    }
+   }
+  },
+  "6_2026-11-01": {
+   "id": 6,
+   "title": "The Heaviest Teaspoon in the Universe",
+   "category": "Space",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 106,
+      "likes": 5,
+      "comments": 0,
+      "duration": "PT22S"
+     }
+    }
+   }
+  },
+  "7_2026-11-01": {
+   "id": 7,
+   "title": "Why Wombat Poop Is Cube-Shaped",
+   "category": "Animals",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 73,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT21S"
+     }
+    }
+   }
+  },
+  "8_2026-11-01": {
+   "id": 8,
+   "title": "Canada Has More Lakes Than Everyone Else",
+   "category": "Geography",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 128,
+      "likes": 6,
+      "comments": 0,
+      "duration": "PT21S"
+     }
+    }
+   }
+  },
+  "9_2026-11-01": {
+   "id": 9,
+   "title": "Oxford Is Older Than the Aztecs",
+   "category": "History",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 69,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT22S"
+     }
+    }
+   }
+  },
+  "10_2026-11-01": {
+   "id": 10,
+   "title": "Your Banana Is Radioactive",
+   "category": "Science",
+   "date": "2026-11-01",
+   "hook": null,
+   "trend": null,
+   "history": {}
+  },
+  "31_2026-11-02": {
+   "id": 31,
+   "title": "Railroads Invented Your Time Zone, Not the Government",
+   "category": "History",
+   "date": "2026-11-02",
+   "hook": null,
+   "trend": null,
+   "history": {}
+  },
+  "32_2026-11-02": {
+   "id": 32,
+   "title": "Shooting Stars Are Mostly Specks of Sand",
+   "category": "Space",
+   "date": "2026-11-02",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 103,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "33_2026-11-03": {
+   "id": 33,
+   "title": "Sunsets on Mars Are Blue, Not Red",
+   "category": "Space",
+   "date": "2026-11-03",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 255,
+      "likes": 5,
+      "comments": 1,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "34_2026-11-03": {
+   "id": 34,
+   "title": "Voyager 1 Is So Far, Messages Take a Whole Day",
+   "category": "Space",
+   "date": "2026-11-03",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 162,
+      "likes": 8,
+      "comments": 1,
+      "duration": "PT30S"
+     }
+    }
+   }
+  },
+  "35_2026-11-04": {
+   "id": 35,
+   "title": "Tonight's Taurid Fireballs Come From a 3.3-Year Comet",
+   "category": "Space",
+   "date": "2026-11-04",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 80,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "36_2026-11-04": {
+   "id": 36,
+   "title": "The Moon Is Slowly Drifting Away From Earth",
+   "category": "Space",
+   "date": "2026-11-04",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 140,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "37_2026-11-05": {
+   "id": 37,
+   "title": "Astronauts See 16 Sunrises Every Day",
+   "category": "Space",
+   "date": "2026-11-05",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 174,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "38_2026-11-05": {
+   "id": 38,
+   "title": "Why You Can See Venus in Broad Daylight",
+   "category": "Space",
+   "date": "2026-11-05",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 131,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT20S"
+     }
+    }
+   }
+  },
+  "39_2026-11-06": {
+   "id": 39,
+   "title": "Hubble Launched Blurry From a Hair-Thin Mistake",
+   "category": "Space",
+   "date": "2026-11-06",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 51,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "40_2026-11-06": {
+   "id": 40,
+   "title": "We Changed an Asteroid's Orbit by 32 Minutes",
+   "category": "Space",
+   "date": "2026-11-06",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 351,
+      "likes": 7,
+      "comments": 0,
+      "duration": "PT31S"
+     }
+    }
+   }
+  },
+  "41_2026-11-07": {
+   "id": 41,
+   "title": "Mars and Jupiter Look Close. They're 370 Million Miles Apart",
+   "category": "Space",
+   "date": "2026-11-07",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 1126,
+      "likes": 27,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "42_2026-11-07": {
+   "id": 42,
+   "title": "Marie Curie's Notebooks Are Still Radioactive Today",
+   "category": "Science",
+   "date": "2026-11-07",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 98,
+      "likes": 2,
+      "comments": 1,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "43_2026-11-08": {
+   "id": 43,
+   "title": "The Canadian Robot Arm That Walks Across the Space Station",
+   "category": "Technology",
+   "date": "2026-11-08",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 227,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "44_2026-11-08": {
+   "id": 44,
+   "title": "The Beaver Dam So Big Satellites Can See It",
+   "category": "Animals",
+   "date": "2026-11-08",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 221,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "45_2026-11-09": {
+   "id": 45,
+   "title": "Rockets Get a Free 900 mph Boost From Earth",
+   "category": "Space",
+   "date": "2026-11-09",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 360,
+      "likes": 5,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "46_2026-11-09": {
+   "id": 46,
+   "title": "Why Flying Is Easier on Saturn's Moon Titan",
+   "category": "Space",
+   "date": "2026-11-09",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 20,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT25S"
+     }
+    }
+   }
+  },
+  "47_2026-11-10": {
+   "id": 47,
+   "title": "Why Thanksgiving Cranberries Float on Water",
+   "category": "Food",
+   "date": "2026-11-10",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 46,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "48_2026-11-10": {
+   "id": 48,
+   "title": "The Meteor Shower That Rained Thousands a Minute",
+   "category": "Space",
+   "date": "2026-11-10",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 238,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "49_2026-11-11": {
+   "id": 49,
+   "title": "Real Sand Dunes Can Sing Like a Bass Guitar",
+   "category": "Nature",
+   "date": "2026-11-11",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 46,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT25S"
+     }
+    }
+   }
+  },
+  "50_2026-11-11": {
+   "id": 50,
+   "title": "How Spacecraft Steal Speed From Planets for Free",
+   "category": "Space",
+   "date": "2026-11-11",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 69,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "51_2026-11-12": {
+   "id": 51,
+   "title": "Supermoons Aren't Rare: 1 in 4 Full Moons Is One",
+   "category": "Space",
+   "date": "2026-11-12",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 148,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "52_2026-11-12": {
+   "id": 52,
+   "title": "The Space Shuttle That Kids Named After a Pirate-Era Ship",
+   "category": "History",
+   "date": "2026-11-12",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 43,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "53_2026-11-13": {
+   "id": 53,
+   "title": "The Cat in the Hat Uses Only 236 Different Words",
+   "category": "Language",
+   "date": "2026-11-13",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 190,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "54_2026-11-13": {
+   "id": 54,
+   "title": "Leonid Meteors Hit Earth Head-On at 44 Miles a Second",
+   "category": "Space",
+   "date": "2026-11-13",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 190,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "55_2026-11-14": {
+   "id": 55,
+   "title": "The Mars Storm That Hid Everything but Four Volcanoes",
+   "category": "Space",
+   "date": "2026-11-14",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 1011,
+      "likes": 11,
+      "comments": 0,
+      "duration": "PT32S"
+     }
+    }
+   }
+  },
+  "56_2026-11-14": {
+   "id": 56,
+   "title": "Earth's Ozone Layer Is Only 3 Millimeters Thick",
+   "category": "Science",
+   "date": "2026-11-14",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 231,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "57_2026-11-15": {
+   "id": 57,
+   "title": "The Beaver Moon Is Named for Animals With Iron Teeth",
+   "category": "Animals",
+   "date": "2026-11-15",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 18,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "58_2026-11-15": {
+   "id": 58,
+   "title": "The Planet Closest to the Sun Has Ice",
+   "category": "Space",
+   "date": "2026-11-15",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 335,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "59_2026-11-16": {
+   "id": 59,
+   "title": "The Blaze Star: A Star That Appears Out of Nowhere",
+   "category": "Space",
+   "date": "2026-11-16",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 376,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "60_2026-11-16": {
+   "id": 60,
+   "title": "Wild Turkeys Can Fly 55 mph and Sleep in Trees",
+   "category": "Animals",
+   "date": "2026-11-16",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 380,
+      "likes": 5,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "61_2026-11-17": {
+   "id": 61,
+   "title": "Katniss From The Hunger Games Is a Real Plant",
+   "category": "Nature",
+   "date": "2026-11-17",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 582,
+      "likes": 8,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "62_2026-11-17": {
+   "id": 62,
+   "title": "The Only Place on Earth With Gators and Crocs",
+   "category": "Animals",
+   "date": "2026-11-17",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 949,
+      "likes": 16,
+      "comments": 1,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "63_2026-11-18": {
+   "id": 63,
+   "title": "Macy's Parade Balloons Were Once Set Free in the Sky",
+   "category": "History",
+   "date": "2026-11-18",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 81,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "64_2026-11-18": {
+   "id": 64,
+   "title": "Why Your Airplane Window Has a Tiny Hole",
+   "category": "Technology",
+   "date": "2026-11-18",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 90,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT25S"
+     }
+    }
+   }
+  },
+  "65_2026-11-19": {
+   "id": 65,
+   "title": "The Exploding Star Astronomers Use as a Cosmic Ruler",
+   "category": "Space",
+   "date": "2026-11-19",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 629,
+      "likes": 7,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "66_2026-11-19": {
+   "id": 66,
+   "title": "Your Thanksgiving Pumpkin Pie Is Made From a Giant Berry",
+   "category": "Food",
+   "date": "2026-11-19",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 441,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "67_2026-11-20": {
+   "id": 67,
+   "title": "Saturn Is Lighter Than Water. It Would Float.",
+   "category": "Space",
+   "date": "2026-11-20",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 300,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "68_2026-11-20": {
+   "id": 68,
+   "title": "The Black Hole Photo That Traveled by Cargo Plane",
+   "category": "Technology",
+   "date": "2026-11-20",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 444,
+      "likes": 5,
+      "comments": 0,
+      "duration": "PT31S"
+     }
+    }
+   }
+  },
+  "69_2026-11-21": {
+   "id": 69,
+   "title": "NASA Spun Mars Helicopter Blades Past the Speed of Sound",
+   "category": "Space",
+   "date": "2026-11-21",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 692,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT32S"
+     }
+    }
+   }
+  },
+  "70_2026-11-21": {
+   "id": 70,
+   "title": "Voyager's Map Home Is Made of 14 Spinning Dead Stars",
+   "category": "Space",
+   "date": "2026-11-21",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 111,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "71_2026-11-22": {
+   "id": 71,
+   "title": "Chocolate Only Exists Thanks to a Pinhead-Sized Fly",
+   "category": "Nature",
+   "date": "2026-11-22",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 858,
+      "likes": 7,
+      "comments": 0,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "72_2026-11-22": {
+   "id": 72,
+   "title": "Why Moon Dust Is Sharper Than Any Dust on Earth",
+   "category": "Space",
+   "date": "2026-11-22",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 83,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "73_2026-11-23": {
+   "id": 73,
+   "title": "NASA's Newest Telescope Has a Spy Satellite Mirror",
+   "category": "Space",
+   "date": "2026-11-23",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 121,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "74_2026-11-23": {
+   "id": 74,
+   "title": "The 2,000-Year-Old Greek Computer Found in a Shipwreck",
+   "category": "History",
+   "date": "2026-11-23",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 123,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "75_2026-11-24": {
+   "id": 75,
+   "title": "Mercury's Sun Rises, Stops, and Sets Backward",
+   "category": "Space",
+   "date": "2026-11-24",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 324,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "76_2026-11-24": {
+   "id": 76,
+   "title": "Thanksgiving Football Started as a Radio Marketing Stunt",
+   "category": "History",
+   "date": "2026-11-24",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 92,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT25S"
+     }
+    }
+   }
+  },
+  "77_2026-11-25": {
+   "id": 77,
+   "title": "Uranus Has 42 Years of Daylight, Then 42 of Night",
+   "category": "Space",
+   "date": "2026-11-25",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 293,
+      "likes": 3,
+      "comments": 1,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "78_2026-11-25": {
+   "id": 78,
+   "title": "Canada's Bay of Fundy Has the Biggest Tides on Earth",
+   "category": "Geography",
+   "date": "2026-11-25",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 271,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "79_2026-11-26": {
+   "id": 79,
+   "title": "The First Barcode Ever Scanned Was a Pack of Gum",
+   "category": "History",
+   "date": "2026-11-26",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 292,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "80_2026-11-26": {
+   "id": 80,
+   "title": "December's Best Meteor Shower Comes From an Asteroid",
+   "category": "Space",
+   "date": "2026-11-26",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "81_2026-11-27": {
+   "id": 81,
+   "title": "Webb's New Photo: Light That Traveled 11,000 Years",
+   "category": "Space",
+   "date": "2026-11-27",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 408,
+      "likes": 6,
+      "comments": 1,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "82_2026-11-27": {
+   "id": 82,
+   "title": "Saturn's Giant Rings Are Only 30 Feet Thick",
+   "category": "Space",
+   "date": "2026-11-27",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 77,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT24S"
+     }
+    }
+   }
+  },
+  "83_2026-11-28": {
+   "id": 83,
+   "title": "A Tiny Moon With Twice Earth's Ocean Water",
+   "category": "Space",
+   "date": "2026-11-28",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 119,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT24S"
+     }
+    }
+   }
+  },
+  "84_2026-11-28": {
+   "id": 84,
+   "title": "Euclid Found a Comet, But 95% of the Universe Is Hidden",
+   "category": "Space",
+   "date": "2026-11-28",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 99,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "85_2026-11-29": {
+   "id": 85,
+   "title": "How Astronauts Grow Salad Where Water Floats",
+   "category": "Space",
+   "date": "2026-11-29",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 54,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT23S"
+     }
+    }
+   }
+  },
+  "86_2026-11-29": {
+   "id": 86,
+   "title": "Space Cargo Ships Die at Earth's Loneliest Spot",
+   "category": "Geography",
+   "date": "2026-11-29",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 21,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT30S"
+     }
+    }
+   }
+  },
+  "87_2026-11-30": {
+   "id": 87,
+   "title": "Earth Is Closest to the Sun in Winter",
+   "category": "Science",
+   "date": "2026-11-30",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 81,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "88_2026-11-30": {
+   "id": 88,
+   "title": "The Desert Dust That Feeds the Amazon Rainforest",
+   "category": "Nature",
+   "date": "2026-11-30",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 29,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "89_2026-12-01": {
+   "id": 89,
+   "title": "Why Stars Twinkle But Planets Don't",
+   "category": "Space",
+   "date": "2026-12-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 162,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "11_2026-12-01": {
+   "id": 11,
+   "title": "Sea Otters Hold Hands When They Sleep",
+   "category": "Animals",
+   "date": "2026-12-01",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 89,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT17S"
+     }
+    }
+   }
+  },
+  "12_2026-12-02": {
+   "id": 12,
+   "title": "Moon Footprints Last Millions of Years",
+   "category": "Space",
+   "date": "2026-12-02",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 89,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT19S"
+     }
+    }
+   }
+  },
+  "90_2026-12-03": {
+   "id": 90,
+   "title": "The Earliest Sunset Isn't on the Shortest Day",
+   "category": "Science",
+   "date": "2026-12-03",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "91_2026-12-03": {
+   "id": 91,
+   "title": "The Probe That Flies Through the Sun's Atmosphere and Survives",
+   "category": "Space",
+   "date": "2026-12-03",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 185,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "92_2026-12-04": {
+   "id": 92,
+   "title": "Reindeer Eyes Turn Blue in Winter",
+   "category": "Animals",
+   "date": "2026-12-04",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 98,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "93_2026-12-04": {
+   "id": 93,
+   "title": "The Jupiter Probe With Wings Bigger Than a Basketball Court",
+   "category": "Space",
+   "date": "2026-12-04",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 183,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT30S"
+     }
+    }
+   }
+  },
+  "94_2026-12-05": {
+   "id": 94,
+   "title": "The Tiny Animal That Survived Open Space",
+   "category": "Animals",
+   "date": "2026-12-05",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 517,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT30S"
+     }
+    }
+   }
+  },
+  "95_2026-12-05": {
+   "id": 95,
+   "title": "The Star in Orion That Could Swallow Mars",
+   "category": "Space",
+   "date": "2026-12-05",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 806,
+      "likes": 15,
+      "comments": 1,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "96_2026-12-06": {
+   "id": 96,
+   "title": "Roman Telescope Parks at a Gravity Sweet Spot",
+   "category": "Space",
+   "date": "2026-12-06",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 446,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT26S"
+     }
+    }
+   }
+  },
+  "97_2026-12-06": {
+   "id": 97,
+   "title": "Why a Bomb Cyclone Is Named After a Bomb",
+   "category": "Science",
+   "date": "2026-12-06",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 125,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "98_2026-12-07": {
+   "id": 98,
+   "title": "The Famous Blue Marble Photo Was Taken Upside Down",
+   "category": "Space",
+   "date": "2026-12-07",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "99_2026-12-08": {
+   "id": 99,
+   "title": "He Ran a Marathon in Space and Traveled 66,000 Miles",
+   "category": "Space",
+   "date": "2026-12-08",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 509,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "100_2026-12-08": {
+   "id": 100,
+   "title": "Dune's Desert Planet? Earth's Biggest Desert Is Ice",
+   "category": "Geography",
+   "date": "2026-12-08",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 391,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT29S"
+     }
+    }
+   }
+  },
+  "101_2026-12-09": {
+   "id": 101,
+   "title": "The Fuzzy 'Star' in Orion Is Really a Star Nursery",
+   "category": "Space",
+   "date": "2026-12-09",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 206,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "102_2026-12-09": {
+   "id": 102,
+   "title": "Earth Had a Second Moon This Year. It Just Left",
+   "category": "Space",
+   "date": "2026-12-09",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 485,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT31S"
+     }
+    }
+   }
+  },
+  "103_2026-12-10": {
+   "id": 103,
+   "title": "The Spiky Stars in NASA's New Photos Aren't Real",
+   "category": "Space",
+   "date": "2026-12-10",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 273,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "13_2026-12-10": {
+   "id": 13,
+   "title": "Where Do Your Missing Bones Go?",
+   "category": "Human Body",
+   "date": "2026-12-10",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 284,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT22S"
+     }
+    }
+   }
+  },
+  "14_2026-12-11": {
+   "id": 14,
+   "title": "Lightning Is Hotter Than the Sun",
+   "category": "Science",
+   "date": "2026-12-11",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 140,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT22S"
+     }
+    }
+   }
+  },
+  "15_2026-12-11": {
+   "id": 15,
+   "title": "Flamingos Aren't Born Pink",
+   "category": "Animals",
+   "date": "2026-12-11",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 236,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT19S"
+     }
+    }
+   }
+  },
+  "16_2026-12-12": {
+   "id": 16,
+   "title": "The War That Lasted 38 Minutes",
+   "category": "History",
+   "date": "2026-12-12",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 213,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT19S"
+     }
+    }
+   }
+  },
+  "17_2026-12-12": {
+   "id": 17,
+   "title": "One Country, 11 Time Zones",
+   "category": "Geography",
+   "date": "2026-12-12",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 744,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT18S"
+     }
+    }
+   }
+  },
+  "18_2026-12-13": {
+   "id": 18,
+   "title": "Sharks Are Older Than Trees",
+   "category": "Animals",
+   "date": "2026-12-13",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 863,
+      "likes": 5,
+      "comments": 0,
+      "duration": "PT20S"
+     }
+    }
+   }
+  },
+  "19_2026-12-13": {
+   "id": 19,
+   "title": "Saturn Would Float in Water",
+   "category": "Space",
+   "date": "2026-12-13",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT19S"
+     }
+    }
+   }
+  },
+  "20_2026-12-14": {
+   "id": 20,
+   "title": "Peanuts Aren't Nuts",
+   "category": "Food",
+   "date": "2026-12-14",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 239,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT16S"
+     }
+    }
+   }
+  },
+  "21_2026-12-14": {
+   "id": 21,
+   "title": "The Most Complicated Word in English",
+   "category": "Language",
+   "date": "2026-12-14",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 76,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT20S"
+     }
+    }
+   }
+  },
+  "22_2026-12-15": {
+   "id": 22,
+   "title": "Your Heart's Daily Workout",
+   "category": "Human Body",
+   "date": "2026-12-15",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT19S"
+     }
+    }
+   }
+  },
+  "23_2026-12-15": {
+   "id": 23,
+   "title": "The Napoleon Height Myth",
+   "category": "History",
+   "date": "2026-12-15",
+   "hook": null,
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 78,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT19S"
+     }
+    }
+   }
+  },
+  "24_2026-12-16": {
+   "id": 24,
+   "title": "More Trees Than Stars",
+   "category": "Nature",
+   "date": "2026-12-16",
+   "hook": "There are more trees on Earth than stars in our galaxy.",
+   "trend": null,
+   "history": {
+    "2026-12-16": {
+     "yt": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT19S"
+     }
+    }
+   }
+  }
+ },
+ "updated": "2026-12-16"
+}

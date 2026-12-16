@@ -859,5 +859,16 @@
     "youtube_id": "mr_UXZ7ayU4",
     "facebook_id": "2422663771829119",
     "instagram_id": "18503875612107798"
+  },
+  {
+    "id": 24,
+    "title": "More Trees Than Stars",
+    "category": "Nature",
+    "date": "2026-12-16",
+    "youtube_id": "7xMCJPecSl4",
+    "facebook_id": "1489572546484828",
+    "instagram_id": "17920419486503265",
+    "hook": "There are more trees on Earth than stars in our galaxy.",
+    "trend": null
   }
 ]
