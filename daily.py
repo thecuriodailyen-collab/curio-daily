@@ -36,7 +36,8 @@ def main():
         return
     posted = load(STATE, [])
     posted.append({"id": fact["id"], "title": fact["title"], "category": fact["category"],
-                   "date": datetime.date.today().isoformat(), "youtube_id": yt, "facebook_id": fb, "instagram_id": ig})
+                   "date": datetime.date.today().isoformat(), "youtube_id": yt, "facebook_id": fb, "instagram_id": ig,
+                   "hook": fact.get("hook"), "trend": fact.get("trend")})
     STATE.write_text(json.dumps(posted, indent=2, ensure_ascii=False))
     if errors:
         print("\n".join(errors))

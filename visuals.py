@@ -118,7 +118,7 @@ class Scenes:
         rnd = random.Random(fact["id"])
         self.layout = [rnd.choice([-1, 1]) for _ in timeline]
         for s in timeline:
-            s["chunks"] = R.chunk_words(s["words"]) if s["kind"] == "beat" else None
+            s["chunks"] = R.chunk_words(s["words"]) if s["kind"] in ("beat", "hook") else None
         self.starts = [max(0.0, s["start"] - 0.12) for s in timeline]
         self.starts[0] = 0.0
         # real stock footage per scene (falls back to the graphic background)
@@ -129,6 +129,8 @@ class Scenes:
         fact["_pexels"] = any(paths)
         self.clips = [footage.Clip(p, d) if p else None for p, d in zip(paths, durs)]
         self.shade = footage.make_shade() if any(self.clips) else None
+        # lighter shade on the opening shot so the subject is clearly visible in the first second
+        self.shade_hook = footage.make_shade(light=True) if any(self.clips) else None
         self.cur_clip = None
 
     def scene_at(self, t):
@@ -150,7 +152,8 @@ class Scenes:
         real = clip.next() if clip else None
         if real is not None:
             im = real.copy()
-            im.paste(self.shade, (0, 0), self.shade)
+            shade = self.shade_hook if seg["kind"] == "hook" else self.shade
+            im.paste(shade, (0, 0), shade)
         else:
             im = self.bg.copy()
             # moving blobs, side alternates per scene
@@ -172,10 +175,8 @@ class Scenes:
                 self.draw_stat(d, local)
             elif real is None:  # with real footage the video itself is the illustration
                 self.draw_emoji(im, self.emo[i], local, t, big=(kind == "hook"))
-            if kind == "hook":
-                self.draw_hook(d, seg, t)
-            else:
-                self.draw_caption(d, seg, t)
+            # hook = 2-3 big words at a time (no wall of text), same style as the captions
+            self.draw_caption(d, seg, t, big=(kind == "hook"))
         self.draw_header(d, t, i)
         self.draw_whoosh(d, local, i)
 
@@ -221,9 +222,10 @@ class Scenes:
         d.polygon([(x + 80, 0), (x + 130, 0), (x + 330, H), (x + 280, H)], fill=R.C_ACCENT)
 
     def draw_emoji(self, im, ch, local, t, big=False):
-        size = 330 if big else 420
+        size = 460 if big else 420
         e = emoji_img(ch, size)
-        s = max(0.05, ease_out_back(local / 0.38))
+        # opening shot: visual is there at full size from frame one
+        s = 1.0 if big else max(0.05, ease_out_back(local / 0.38))
         bob = 14 * math.sin(t * 2.4)
         ang = 5 * math.sin(t * 1.7)
         img = e.rotate(ang, resample=Image.BICUBIC, expand=True)
@@ -281,13 +283,13 @@ class Scenes:
                 idx += 1
             y += lh
 
-    def draw_caption(self, d, seg, t):
+    def draw_caption(self, d, seg, t, big=False):
         chunks = seg["chunks"]
         cur = chunks[0]
         for ch in chunks:
             if ch[0][1] - 0.02 <= t:
                 cur = ch
-        base = 112
+        base = 132 if big else 112
         fnt = R.font(R.FONT_BLACK, base)
         words = [w[0].upper() for w in cur]
         lines = R.wrap(" ".join(words), fnt, W - 160, d)
@@ -299,11 +301,11 @@ class Scenes:
             x = (W - lw) / 2
             for w in line:
                 ws, we = cur[min(idx, len(cur) - 1)][1], cur[min(idx, len(cur) - 1)][2]
-                if t < ws - 0.03:  # not spoken yet: hidden (words appear as they are said)
+                if t < ws - 0.03 and not (big and t < 0.4):  # not spoken yet: hidden (words appear as they are said)
                     x += d.textlength(w + " ", font=fnt)
                     idx += 1
                     continue
-                pop = ease_out_back((t - ws + 0.03) / 0.16)
+                pop = 1.0 if (big and t < ws) else ease_out_back((t - ws + 0.03) / 0.16)
                 sz = max(10, int(base * (0.55 + 0.45 * pop)))
                 f2 = R.font(R.FONT_BLACK, sz)
                 tw = d.textlength(w, font=fnt)

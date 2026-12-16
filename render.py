@@ -125,7 +125,7 @@ def split_tokens(words):
 def build_timeline(fact, workdir, voice=True):
     """Returns (timeline, total_duration, voice_wav_or_None).
     timeline = list of segments {kind, start, end, words:[[w,s,e],...]}"""
-    timeline, t, parts = [], 0.35, []
+    timeline, t, parts = [], 0.05, []  # voice starts right away: no silent first frame
     for i, (kind, text) in enumerate(segments_for(fact)):
         if voice:
             mp3 = os.path.join(workdir, f"seg{i}.mp3")

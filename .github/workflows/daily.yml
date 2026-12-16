@@ -45,6 +45,13 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python daily.py ${{ inputs.render_only && '--render-only' || '' }}
+      - name: Collect performance stats (read by the weekly review)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python stats.py
       - name: Keep a copy of the video (downloadable 14 days)
         if: always()
         uses: actions/upload-artifact@v4
@@ -58,6 +65,7 @@ jobs:
           git config user.name "curio-bot"
           git config user.email "curio-bot@users.noreply.github.com"
           git add posted.json
+          [ -f stats.json ] && git add stats.json || true
           [ -f generated.json ] && git add generated.json || true
           git diff --cached --quiet || git commit -m "Posted daily fact"
           git push

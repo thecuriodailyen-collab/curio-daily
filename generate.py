@@ -20,7 +20,7 @@ Write ONE new fact in the category "{category}". It must be:
 Return ONLY a JSON object with exactly these keys:
 {{
   "category": "{category}",
-  "hook": "One punchy sentence, max 14 words, that states the surprising fact itself.",
+  "hook": "MAX 8 words, readable in under 2 seconds. Open a curiosity gap: tease the surprise or ask a question WITHOUT giving the answer or the explanation (beat 1 reveals it). Good: 'Earth had a second moon. Nobody noticed.' Bad: 'Earth had a tiny second moon for seven months. It just left.'",
   "beats": ["3 short sentences (max 18 words each) explaining WHY or HOW, each adding new information"],
   "stat": {{"big": "short number or word, max 9 characters", "label": "max 5 words describing it"}},
   "question": "One short question to invite comments, max 10 words.",
@@ -28,7 +28,7 @@ Return ONLY a JSON object with exactly these keys:
   "tags": ["4 lowercase single-word tags"],
   "source": "The reputable source a viewer can check",
   "emoji": ["5 single emojis that illustrate, in order: the hook, beat 1, beat 2, beat 3, the question"],
-  "footage": ["5 stock-video search queries (2-3 concrete, filmable English words, e.g. 'octopus underwater', 'lightning storm'), in order: hook, beat 1, beat 2, beat 3, question. Each must show what that sentence talks about; no abstract words, no people's names"]
+  "footage": ["5 stock-video search queries (2-3 concrete, filmable English words, e.g. 'octopus underwater', 'lightning storm'), in order: hook (the most striking, eye-catching shot of the subject: it is the very first frame people see), beat 1, beat 2, beat 3, question. Each must show what that sentence talks about; no abstract words, no people's names"]
 }}"""
 
 
@@ -98,7 +98,7 @@ When you are done searching, answer with ONLY a JSON object (no other text) with
 {{
   "trend": "the trending topic it connects to, max 8 words",
   "category": "one of: {categories}",
-  "hook": "One punchy sentence, max 14 words, that states the surprising fact (it can mention the trend).",
+  "hook": "MAX 8 words, readable in under 2 seconds. Open a curiosity gap: tease the surprise or ask a question WITHOUT giving the answer or the explanation (beat 1 reveals it). Good: 'Earth had a second moon. Nobody noticed.' Bad: 'Earth had a tiny second moon for seven months. It just left.' It can mention the trend.",
   "beats": ["3 short sentences (max 18 words each) explaining WHY or HOW, each adding new information"],
   "stat": {{"big": "short number or word, max 9 characters", "label": "max 5 words describing it"}},
   "question": "One short question to invite comments, max 10 words.",
@@ -106,7 +106,7 @@ When you are done searching, answer with ONLY a JSON object (no other text) with
   "tags": ["4 lowercase single-word tags, one of them about the trend"],
   "source": "The reputable source a viewer can check",
   "emoji": ["5 single emojis that illustrate, in order: the hook, beat 1, beat 2, beat 3, the question"],
-  "footage": ["5 stock-video search queries (2-3 concrete, filmable English words, e.g. 'octopus underwater', 'lightning storm'), in order: hook, beat 1, beat 2, beat 3, question. Each must show what that sentence talks about; no abstract words, no people's names, no brand names"]
+  "footage": ["5 stock-video search queries (2-3 concrete, filmable English words, e.g. 'octopus underwater', 'lightning storm'), in order: hook (the most striking, eye-catching shot of the subject: it is the very first frame people see), beat 1, beat 2, beat 3, question. Each must show what that sentence talks about; no abstract words, no people's names, no brand names"]
 }}"""
 
 
@@ -140,6 +140,8 @@ def generate_trending():
             raise ValueError(f"missing {k}")
     if len(fact["beats"]) != 3:
         raise ValueError("need 3 beats")
+    if len(fact["hook"].split()) > 10:
+        raise ValueError("hook too long")
     if fact["category"] not in CATEGORIES:
         fact["category"] = "Science"
     all_ids = [f["id"] for f in load(BANK, []) + load(GENERATED, [])]

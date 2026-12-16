@@ -124,10 +124,14 @@ class Clip:
             self.proc = None
 
 
-def make_shade():
-    """Dark gradient so white captions stay readable over any footage."""
+def make_shade(light=False):
+    """Dark gradient so white captions stay readable over any footage.
+    light=True: opening shot, subject stays bright; only the caption band is darkened."""
     y = np.linspace(0, 1, H)[:, None]
-    a = 0.45 + 0.40 * np.clip((0.22 - y) / 0.22, 0, 1) + 0.30 * np.clip((y - 0.45) / 0.4, 0, 1)
+    if light:
+        a = 0.10 + 0.45 * np.exp(-((y - 0.6) / 0.12) ** 2)
+    else:
+        a = 0.45 + 0.40 * np.clip((0.22 - y) / 0.22, 0, 1) + 0.30 * np.clip((y - 0.45) / 0.4, 0, 1)
     a = (np.clip(a, 0, 0.85) * 255).astype(np.uint8)
     rgba = np.zeros((H, W, 4), np.uint8)
     rgba[..., 3] = np.repeat(a, W, axis=1)
