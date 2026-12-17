@@ -608,7 +608,7 @@
     },
     "2026-12-17": {
      "yt": {
-      "views": 360,
+      "views": 361,
       "likes": 5,
       "comments": 0,
       "duration": "PT28S"
@@ -972,7 +972,7 @@
     },
     "2026-12-17": {
      "yt": {
-      "views": 376,
+      "views": 377,
       "likes": 1,
       "comments": 0,
       "duration": "PT26S"
@@ -2350,7 +2350,7 @@
     },
     "2026-12-17": {
      "yt": {
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "comments": 0,
       "duration": "PT19S"
@@ -2428,7 +2428,7 @@
     },
     "2026-12-17": {
      "yt": {
-      "views": 10,
+      "views": 9,
       "likes": 0,
       "comments": 0,
       "duration": "PT19S"
@@ -2454,7 +2454,7 @@
     },
     "2026-12-17": {
      "yt": {
-      "views": 105,
+      "views": 123,
       "likes": 1,
       "comments": 0,
       "duration": "PT19S"
@@ -2480,8 +2480,8 @@
     },
     "2026-12-17": {
      "yt": {
-      "views": 129,
-      "likes": 2,
+      "views": 182,
+      "likes": 1,
       "comments": 0,
       "duration": "PT19S"
      }
@@ -2532,7 +2532,7 @@
     },
     "2026-12-17": {
      "yt": {
-      "views": 62,
+      "views": 104,
       "likes": 1,
       "comments": 0,
       "duration": "PT19S"
@@ -2550,10 +2550,28 @@
    "history": {
     "2026-12-17": {
      "yt": {
+      "views": 529,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT21S"
+     }
+    }
+   }
+  },
+  "28_2026-12-17": {
+   "id": 28,
+   "title": "Australia Is Wider Than the Moon",
+   "category": "Geography",
+   "date": "2026-12-17",
+   "hook": "Australia is wider than the Moon.",
+   "trend": null,
+   "history": {
+    "2026-12-17": {
+     "yt": {
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": "PT21S"
+      "duration": "PT17S"
      }
     }
    }
