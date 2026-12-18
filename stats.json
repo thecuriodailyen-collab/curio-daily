@@ -2764,7 +2764,7 @@
     },
     "2026-12-18": {
      "yt": {
-      "views": 206,
+      "views": 207,
       "likes": 3,
       "comments": 0,
       "duration": "PT28S"
@@ -3206,7 +3206,7 @@
     },
     "2026-12-18": {
      "yt": {
-      "views": 135,
+      "views": 136,
       "likes": 1,
       "comments": 0,
       "duration": "PT19S"
@@ -3240,7 +3240,7 @@
     },
     "2026-12-18": {
      "yt": {
-      "views": 186,
+      "views": 187,
       "likes": 1,
       "comments": 0,
       "duration": "PT19S"
@@ -3308,7 +3308,7 @@
     },
     "2026-12-18": {
      "yt": {
-      "views": 110,
+      "views": 115,
       "likes": 1,
       "comments": 0,
       "duration": "PT19S"
@@ -3334,8 +3334,8 @@
     },
     "2026-12-18": {
      "yt": {
-      "views": 643,
-      "likes": 7,
+      "views": 862,
+      "likes": 6,
       "comments": 0,
       "duration": "PT21S"
      }
@@ -3360,7 +3360,7 @@
     },
     "2026-12-18": {
      "yt": {
-      "views": 133,
+      "views": 152,
       "likes": 2,
       "comments": 0,
       "duration": "PT17S"
@@ -3378,10 +3378,28 @@
    "history": {
     "2026-12-18": {
      "yt": {
+      "views": 189,
+      "likes": 3,
+      "comments": 0,
+      "duration": "PT20S"
+     }
+    }
+   }
+  },
+  "30_2026-12-18": {
+   "id": 30,
+   "title": "The Eiffel Tower Grows in Summer",
+   "category": "Science",
+   "date": "2026-12-18",
+   "hook": "The Eiffel Tower grows taller every summer.",
+   "trend": null,
+   "history": {
+    "2026-12-18": {
+     "yt": {
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": "PT20S"
+      "duration": "PT18S"
      }
     }
    }
