@@ -36,6 +36,18 @@ def load(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+def check(r):
+    """Like raise_for_status, but shows the API's own error message in the log."""
+    if r.ok:
+        return
+    try:
+        err = r.json().get("error", {})
+        detail = f"{err.get('type', '?')}: {err.get('message', r.text[:500])}"
+    except ValueError:
+        detail = r.text[:500]
+    raise RuntimeError(f"Claude API error {r.status_code} -> {detail}")
+
+
 def covered_titles():
     return [p["title"] for p in load(STATE, [])]
 
@@ -73,7 +85,7 @@ def generate_new():
         "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
         json={"model": cfg.get("claude_model", "claude-sonnet-5-5"), "max_tokens": 1200,
               "messages": [{"role": "user", "content": PROMPT.format(category=category, covered=covered)}]})
-    r.raise_for_status()
+    check(r)
     text = "".join(b.get("text", "") for b in r.json()["content"])
     fact = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
     all_ids = [f["id"] for f in load(BANK, []) + load(GENERATED, [])]
@@ -126,7 +138,7 @@ def generate_trending():
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
             json={"model": cfg.get("claude_model", "claude-sonnet-5-5"), "max_tokens": 4000,
                   "messages": messages, "tools": tools})
-        r.raise_for_status()
+        check(r)
         data = r.json()
         if data.get("stop_reason") != "pause_turn":
             break
