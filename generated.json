@@ -2845,5 +2845,44 @@
     ],
     "id": 103,
     "generated": true
+  },
+  {
+    "trend": "Christmas Eve supermoon, closest since 2018",
+    "category": "Science",
+    "hook": "The Christmas moon looks huge. It's a trick.",
+    "beats": [
+      "A low moon looks giant, but it's the same size all night. Cameras prove it.",
+      "Hold your pinky out at arm's length. It covers the full moon, low or high.",
+      "Your brain scales the moon up near the horizon. The moon is actually slightly farther away there."
+    ],
+    "stat": {
+      "big": "0.5°",
+      "label": "Moon's width in the sky"
+    },
+    "question": "Did your pinky cover the moon?",
+    "title": "The Giant Horizon Moon Is a Trick Your Brain Plays",
+    "tags": [
+      "moon",
+      "illusion",
+      "supermoon",
+      "christmas"
+    ],
+    "source": "National Geographic; NASA Science (Moon illusion explainers)",
+    "emoji": [
+      "🌕",
+      "📷",
+      "🤙",
+      "🧠",
+      "❓"
+    ],
+    "footage": [
+      "full moon rising",
+      "moon timelapse sky",
+      "hand pointing moon",
+      "moon over city skyline",
+      "full moon night"
+    ],
+    "id": 104,
+    "generated": true
   }
 ]
