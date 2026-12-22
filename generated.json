@@ -2884,5 +2884,44 @@
     ],
     "id": 104,
     "generated": true
+  },
+  {
+    "trend": "NORAD Tracks Santa on Christmas Eve",
+    "category": "History",
+    "hook": "Why does a military base track Santa?",
+    "beats": [
+      "In 1955, a Sears ad gave kids a number to call Santa. It reached a military hotline.",
+      "Colonel Harry Shoup picked up the red phone, played along, and his crew began tracking Santa.",
+      "Since 1958, NORAD, the joint US-Canada command, has kept it going. Over 1,000 volunteers answer calls."
+    ],
+    "stat": {
+      "big": "1955",
+      "label": "Year the wrong number rang"
+    },
+    "question": "Did you ever track Santa as a kid?",
+    "title": "The Wrong Number That Made the Military Track Santa",
+    "tags": [
+      "santa",
+      "history",
+      "norad",
+      "christmas"
+    ],
+    "source": "NORAD (norad.mil) and Military.com",
+    "emoji": [
+      "🎅",
+      "📞",
+      "🪖",
+      "🛰️",
+      "🎄"
+    ],
+    "footage": [
+      "santa claus sleigh",
+      "red telephone ringing",
+      "air force radar",
+      "night sky satellite",
+      "christmas tree lights"
+    ],
+    "id": 105,
+    "generated": true
   }
 ]
