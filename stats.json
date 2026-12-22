@@ -6654,7 +6654,7 @@
     },
     "2026-12-22": {
      "yt": {
-      "views": 130,
+      "views": 133,
       "likes": 1,
       "comments": 0,
       "duration": "PT23S"
@@ -6669,6 +6669,24 @@
    "date": "2026-12-22",
    "hook": "Why does a military base track Santa?",
    "trend": "NORAD Tracks Santa on Christmas Eve",
+   "history": {
+    "2026-12-22": {
+     "yt": {
+      "views": 85,
+      "likes": 2,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "106_2026-12-22": {
+   "id": 106,
+   "title": "The First Song Ever Played in Space Was Jingle Bells",
+   "category": "History",
+   "date": "2026-12-22",
+   "hook": "What was the first song played in space?",
+   "trend": "Christmas songs topping charts this week",
    "history": {
     "2026-12-22": {
      "yt": {

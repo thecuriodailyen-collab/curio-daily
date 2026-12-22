@@ -2923,5 +2923,44 @@
     ],
     "id": 105,
     "generated": true
+  },
+  {
+    "trend": "Christmas songs topping charts this week",
+    "category": "History",
+    "hook": "What was the first song played in space?",
+    "beats": [
+      "It was Jingle Bells, played in orbit on December 16, 1965, by two NASA astronauts.",
+      "Wally Schirra and Tom Stafford smuggled a tiny harmonica and sleigh bells aboard Gemini 6.",
+      "They first joked on the radio about spotting a UFO called Santa. Both instruments now sit in the Smithsonian."
+    ],
+    "stat": {
+      "big": "4 cm",
+      "label": "Length of the space harmonica"
+    },
+    "question": "Which song would you play in space?",
+    "title": "The First Song Ever Played in Space Was Jingle Bells",
+    "tags": [
+      "jinglebells",
+      "space",
+      "christmas",
+      "nasa"
+    ],
+    "source": "Smithsonian National Air and Space Museum; NASA History; Guinness World Records",
+    "emoji": [
+      "🎵",
+      "🔔",
+      "🎶",
+      "🛰️",
+      "🎄"
+    ],
+    "footage": [
+      "astronaut floating space",
+      "sleigh bells christmas",
+      "harmonica closeup",
+      "museum display artifacts",
+      "christmas lights night"
+    ],
+    "id": 106,
+    "generated": true
   }
 ]
