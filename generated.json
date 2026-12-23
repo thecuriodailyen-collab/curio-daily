@@ -3000,5 +3000,44 @@
     ],
     "id": 107,
     "generated": true
+  },
+  {
+    "trend": "Christmas week poinsettias and long winter nights",
+    "category": "Nature",
+    "hook": "Where are a poinsettia's real flowers?",
+    "beats": [
+      "Those red \"petals\" are really leaves. Botanists call them bracts.",
+      "The true flowers are the tiny yellow buds sitting in the middle.",
+      "The leaves turn red only after about 12 hours of darkness each night."
+    ],
+    "stat": {
+      "big": "12 hours",
+      "label": "of darkness to turn red"
+    },
+    "question": "Did you ever notice the tiny yellow flowers?",
+    "title": "The Christmas 'Flower' That Isn't a Flower",
+    "tags": [
+      "poinsettia",
+      "christmas",
+      "plants",
+      "botany"
+    ],
+    "source": "University of Georgia Extension; Smithsonian Gardens",
+    "emoji": [
+      "🌺",
+      "🍃",
+      "🌼",
+      "🌙",
+      "🎄"
+    ],
+    "footage": [
+      "red poinsettia closeup",
+      "poinsettia leaves",
+      "yellow flower macro",
+      "winter night sky",
+      "christmas decorations"
+    ],
+    "id": 108,
+    "generated": true
   }
 ]

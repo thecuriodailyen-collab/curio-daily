@@ -1194,7 +1194,7 @@
     },
     "2026-12-23": {
      "yt": {
-      "views": 131,
+      "views": 132,
       "likes": 4,
       "comments": 0,
       "duration": "PT20S"
@@ -7470,7 +7470,7 @@
     },
     "2026-12-23": {
      "yt": {
-      "views": 137,
+      "views": 145,
       "likes": 1,
       "comments": 0,
       "duration": "PT23S"
@@ -7522,7 +7522,7 @@
     },
     "2026-12-23": {
      "yt": {
-      "views": 703,
+      "views": 717,
       "likes": 7,
       "comments": 0,
       "duration": "PT27S"
@@ -7537,6 +7537,24 @@
    "date": "2026-12-23",
    "hook": "Tonight's full moon steals the summer Sun's path.",
    "trend": "Tonight's Cold Supermoon before Christmas",
+   "history": {
+    "2026-12-23": {
+     "yt": {
+      "views": 178,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT20S"
+     }
+    }
+   }
+  },
+  "108_2026-12-23": {
+   "id": 108,
+   "title": "The Christmas 'Flower' That Isn't a Flower",
+   "category": "Nature",
+   "date": "2026-12-23",
+   "hook": "Where are a poinsettia's real flowers?",
+   "trend": "Christmas week poinsettias and long winter nights",
    "history": {
     "2026-12-23": {
      "yt": {
