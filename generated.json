@@ -2962,5 +2962,43 @@
     ],
     "id": 106,
     "generated": true
+  },
+  {
+    "trend": "Tonight's Cold Supermoon before Christmas",
+    "category": "Space",
+    "hook": "Tonight's full moon steals the summer Sun's path.",
+    "beats": [
+      "A full Moon always sits on the opposite side of the sky from the Sun.",
+      "In winter the Sun rides low, so the full Moon has to ride high.",
+      "That is why December's Moon climbs like the June Sun and stays up for over 16 hours."
+    ],
+    "stat": {
+      "big": "16+ hrs",
+      "label": "Cold Moon above the horizon"
+    },
+    "question": "Will you look up at the Moon tonight?",
+    "title": "Tonight's Moon Climbs Higher Than the Summer Sun",
+    "tags": [
+      "moon",
+      "winter",
+      "solstice",
+      "supermoon"
+    ],
+    "source": "NASA Goddard Space Flight Center / EarthSky",
+    "emoji": [
+      "🌕",
+      "↔️",
+      "☀️",
+      "🌙"
+    ],
+    "footage": [
+      "full moon night",
+      "moon rising horizon",
+      "winter sun low",
+      "moon night sky timelapse",
+      "snowy winter night"
+    ],
+    "id": 107,
+    "generated": true
   }
 ]
