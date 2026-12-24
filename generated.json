@@ -3039,5 +3039,44 @@
     ],
     "id": 108,
     "generated": true
+  },
+  {
+    "trend": "HBO's Harry Potter series premieres Christmas Day",
+    "category": "Animals",
+    "hook": "Hedwig is a girl. Her owl actors weren't.",
+    "beats": [
+      "Male snowy owls turn whiter as they age. Females keep dark brown bars their whole lives.",
+      "Filmmakers wanted a bright white owl. So Hedwig was played by male snowy owls.",
+      "The bars help a nesting mother hide on the tundra. Snowy owls also hunt in daylight."
+    ],
+    "stat": {
+      "big": "8-10 yrs",
+      "label": "for males to turn white"
+    },
+    "question": "Did you know Hedwig was played by boys?",
+    "title": "Why Hedwig's Owl Actors Were All Boys",
+    "tags": [
+      "owls",
+      "harrypotter",
+      "snowyowl",
+      "birds"
+    ],
+    "source": "Cornell Lab of Ornithology, All About Birds: Snowy Owl",
+    "emoji": [
+      "🦉",
+      "❄️",
+      "🎬",
+      "🥚",
+      "💬"
+    ],
+    "footage": [
+      "snowy owl closeup",
+      "snowy owl snow",
+      "owl flying slow motion",
+      "arctic tundra landscape",
+      "owl head turning"
+    ],
+    "id": 109,
+    "generated": true
   }
 ]
