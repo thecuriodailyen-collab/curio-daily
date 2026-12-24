@@ -3078,5 +3078,44 @@
     ],
     "id": 109,
     "generated": true
+  },
+  {
+    "trend": "Christmas Eve ISS spacewalk to fix cooling",
+    "category": "Space",
+    "hook": "Space is freezing. So why does the ISS overheat?",
+    "beats": [
+      "Space has almost no air, so heat can't blow away. It can only leave as invisible infrared light.",
+      "Pipes of liquid ammonia carry heat outside to huge white radiators, which glow it away into space.",
+      "Two separate loops give the station a backup. One failed this week, so astronauts are swapping its pump."
+    ],
+    "stat": {
+      "big": "70 kW",
+      "label": "max heat ISS radiators shed"
+    },
+    "question": "Would you take a spacewalk on Christmas Eve?",
+    "title": "Space Is Freezing, So Why Does the ISS Overheat?",
+    "tags": [
+      "space",
+      "spacewalk",
+      "ammonia",
+      "christmaseve"
+    ],
+    "source": "NASA, ISS Active Thermal Control System overview",
+    "emoji": [
+      "🥵",
+      "🌬️",
+      "🧊",
+      "🧑‍🚀",
+      "🎄"
+    ],
+    "footage": [
+      "space station orbit",
+      "astronaut spacewalk",
+      "space station solar panels",
+      "earth from space",
+      "christmas lights night"
+    ],
+    "id": 110,
+    "generated": true
   }
 ]

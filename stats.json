@@ -1322,7 +1322,7 @@
     },
     "2026-12-24": {
      "yt": {
-      "views": 132,
+      "views": 133,
       "likes": 4,
       "comments": 0,
       "duration": "PT20S"
@@ -3044,7 +3044,7 @@
     },
     "2026-12-24": {
      "yt": {
-      "views": 377,
+      "views": 378,
       "likes": 1,
       "comments": 0,
       "duration": "PT26S"
@@ -4602,7 +4602,7 @@
     },
     "2026-12-24": {
      "yt": {
-      "views": 271,
+      "views": 273,
       "likes": 0,
       "comments": 0,
       "duration": "PT28S"
@@ -8286,7 +8286,7 @@
     },
     "2026-12-24": {
      "yt": {
-      "views": 145,
+      "views": 146,
       "likes": 1,
       "comments": 0,
       "duration": "PT23S"
@@ -8354,8 +8354,8 @@
     },
     "2026-12-24": {
      "yt": {
-      "views": 721,
-      "likes": 7,
+      "views": 897,
+      "likes": 10,
       "comments": 0,
       "duration": "PT27S"
      }
@@ -8380,7 +8380,7 @@
     },
     "2026-12-24": {
      "yt": {
-      "views": 191,
+      "views": 217,
       "likes": 4,
       "comments": 0,
       "duration": "PT20S"
@@ -8406,7 +8406,7 @@
     },
     "2026-12-24": {
      "yt": {
-      "views": 41,
+      "views": 71,
       "likes": 0,
       "comments": 0,
       "duration": "PT20S"
@@ -8424,10 +8424,28 @@
    "history": {
     "2026-12-24": {
      "yt": {
+      "views": 219,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT24S"
+     }
+    }
+   }
+  },
+  "110_2026-12-24": {
+   "id": 110,
+   "title": "Space Is Freezing, So Why Does the ISS Overheat?",
+   "category": "Space",
+   "date": "2026-12-24",
+   "hook": "Space is freezing. So why does the ISS overheat?",
+   "trend": "Christmas Eve ISS spacewalk to fix cooling",
+   "history": {
+    "2026-12-24": {
+     "yt": {
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": "PT24S"
+      "duration": "PT26S"
      }
     }
    }
