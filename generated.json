@@ -3117,5 +3117,44 @@
     ],
     "id": 110,
     "generated": true
+  },
+  {
+    "trend": "Rams at Seahawks on Christmas night",
+    "category": "Science",
+    "hook": "Football fans once set off earthquake sensors.",
+    "beats": [
+      "In 2011, Seattle Seahawks fans cheered a touchdown run. Nearby seismometers recorded a magnitude 2.0 tremor.",
+      "Thousands of fans jumping and stomping at once shake the stadium. That energy travels into the soil around it.",
+      "Scientists now put earthquake sensors in the stadium on purpose. They use the crowd to test their equipment."
+    ],
+    "stat": {
+      "big": "2.0",
+      "label": "magnitude of the Beast Quake"
+    },
+    "question": "Would your home team's crowd shake the ground?",
+    "title": "The Football Crowd That Registered as an Earthquake",
+    "tags": [
+      "football",
+      "earthquake",
+      "seismology",
+      "christmas"
+    ],
+    "source": "Pacific Northwest Seismic Network, University of Washington (pnsn.org)",
+    "emoji": [
+      "🏈",
+      "📣",
+      "🌍",
+      "🔬",
+      "🤔"
+    ],
+    "footage": [
+      "football stadium crowd",
+      "crowd cheering stadium",
+      "seismograph earthquake",
+      "scientist laboratory computer",
+      "football fans cheering"
+    ],
+    "id": 111,
+    "generated": true
   }
 ]
