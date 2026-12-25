@@ -3156,5 +3156,44 @@
     ],
     "id": 111,
     "generated": true
+  },
+  {
+    "trend": "Curiosity rover breaks Mars longevity record",
+    "category": "Technology",
+    "hook": "A Mars rover is writing a secret message.",
+    "beats": [
+      "Curiosity's wheels have holes that spell J-P-L in Morse code, for its builder.",
+      "Each turn stamps those letters into the Martian dirt, and they stay behind in the tracks.",
+      "It's not just a signature. Cameras use the marks to measure how far the rover really moved."
+    ],
+    "stat": {
+      "big": "6",
+      "label": "wheels stamping Morse code"
+    },
+    "question": "What would you stamp on Mars?",
+    "title": "The Secret Morse Code Message Stamped Across Mars",
+    "tags": [
+      "mars",
+      "curiosity",
+      "rover",
+      "spacerecord"
+    ],
+    "source": "NASA Jet Propulsion Laboratory (jpl.nasa.gov, 'Rover Leaves Tracks in Morse Code')",
+    "emoji": [
+      "🤖",
+      "📡",
+      "🛞",
+      "📏",
+      "❓"
+    ],
+    "footage": [
+      "mars rover",
+      "morse code telegraph",
+      "wheel tracks sand",
+      "red desert dunes",
+      "mars planet"
+    ],
+    "id": 112,
+    "generated": true
   }
 ]
