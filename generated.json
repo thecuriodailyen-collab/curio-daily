@@ -3195,5 +3195,43 @@
     ],
     "id": 112,
     "generated": true
+  },
+  {
+    "category": "Animals",
+    "hook": "Why do hippos ooze red goo?",
+    "beats": [
+      "It's not blood or sweat. Hippo skin glands release a clear fluid that turns red-orange within minutes.",
+      "The fluid holds two pigments, hipposudoric and norhipposudoric acid, that absorb harmful ultraviolet light like a natural sunscreen.",
+      "Researchers also found it slows the growth of bacteria, which may protect cuts in dirty river water."
+    ],
+    "stat": {
+      "big": "2",
+      "label": "pigments that absorb UV light"
+    },
+    "question": "Would you want hippo sunscreen?",
+    "title": "Hippos Ooze a Red 'Sweat' That Works Like Sunscreen",
+    "tags": [
+      "hippo",
+      "animals",
+      "nature",
+      "science"
+    ],
+    "source": "Saikawa et al., 'A red pigment secreted by hippos', Nature (2004)",
+    "emoji": [
+      "🦛",
+      "🩸",
+      "☀️",
+      "🦠",
+      "💬"
+    ],
+    "footage": [
+      "hippo yawning water",
+      "hippo skin closeup",
+      "hippo sunlight river",
+      "hippo muddy water",
+      "hippos resting river"
+    ],
+    "id": 113,
+    "generated": true
   }
 ]
