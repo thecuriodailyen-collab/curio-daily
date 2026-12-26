@@ -10136,7 +10136,7 @@
     },
     "2026-12-26": {
      "yt": {
-      "views": 421,
+      "views": 425,
       "likes": 4,
       "comments": 0,
       "duration": "PT24S"
@@ -10170,7 +10170,7 @@
     },
     "2026-12-26": {
      "yt": {
-      "views": 341,
+      "views": 346,
       "likes": 1,
       "comments": 0,
       "duration": "PT26S"
@@ -10196,7 +10196,7 @@
     },
     "2026-12-26": {
      "yt": {
-      "views": 159,
+      "views": 180,
       "likes": 0,
       "comments": 0,
       "duration": "PT31S"
@@ -10222,7 +10222,7 @@
     },
     "2026-12-26": {
      "yt": {
-      "views": 90,
+      "views": 138,
       "likes": 0,
       "comments": 0,
       "duration": "PT23S"
@@ -10240,10 +10240,28 @@
    "history": {
     "2026-12-26": {
      "yt": {
+      "views": 690,
+      "likes": 4,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "114_2026-12-26": {
+   "id": 114,
+   "title": "The Extra Second Hidden in Some New Year's Eves",
+   "category": "Science",
+   "date": "2026-12-26",
+   "hook": "Some New Year's Eves secretly last longer. Why?",
+   "trend": "New Year's Eve countdown this Thursday",
+   "history": {
+    "2026-12-26": {
+     "yt": {
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": "PT27S"
+      "duration": "PT29S"
      }
     }
    }

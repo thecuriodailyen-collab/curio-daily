@@ -3233,5 +3233,44 @@
     ],
     "id": 113,
     "generated": true
+  },
+  {
+    "trend": "New Year's Eve countdown this Thursday",
+    "category": "Science",
+    "hook": "Some New Year's Eves secretly last longer. Why?",
+    "beats": [
+      "Earth's spin isn't steady, so days drift away from super-precise atomic clocks.",
+      "To fix it, timekeepers added a bonus second, shown as 23:59:60, 27 times since 1972.",
+      "The last one came on New Year's Eve 2016, and timekeepers are now phasing them out."
+    ],
+    "stat": {
+      "big": "27",
+      "label": "extra seconds added since 1972"
+    },
+    "question": "Would you use your bonus second to celebrate?",
+    "title": "The Extra Second Hidden in Some New Year's Eves",
+    "tags": [
+      "time",
+      "newyear",
+      "earth",
+      "leapsecond"
+    ],
+    "source": "NIST (National Institute of Standards and Technology) leap second FAQ",
+    "emoji": [
+      "🎆",
+      "🌍",
+      "⏱️",
+      "🗓️",
+      "💬"
+    ],
+    "footage": [
+      "fireworks new year",
+      "earth rotating space",
+      "atomic clock closeup",
+      "clock ticking midnight",
+      "people cheering countdown"
+    ],
+    "id": 114,
+    "generated": true
   }
 ]
