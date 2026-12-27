@@ -3272,5 +3272,44 @@
     ],
     "id": 114,
     "generated": true
+  },
+  {
+    "trend": "Quadrantid meteor shower peaks January 3–4",
+    "category": "Space",
+    "hook": "This meteor shower is named after something that doesn't exist.",
+    "beats": [
+      "In 1795, French astronomer Jérôme Lalande invented a constellation called Quadrans Muralis, the Mural Quadrant.",
+      "In 1922, astronomers set the official sky map at 88 constellations. Quadrans Muralis was cut.",
+      "The meteors kept the old name, though they now seem to fly out near Boötes."
+    ],
+    "stat": {
+      "big": "88",
+      "label": "official constellations today"
+    },
+    "question": "Which constellation would you invent?",
+    "title": "The Meteor Shower Named After a Constellation That's Gone",
+    "tags": [
+      "quadrantids",
+      "meteors",
+      "constellations",
+      "astronomy"
+    ],
+    "source": "International Astronomical Union (IAU) and American Meteor Society",
+    "emoji": [
+      "🌠",
+      "🔭",
+      "🗺️",
+      "✨",
+      "🤔"
+    ],
+    "footage": [
+      "meteor shower night",
+      "old brass telescope",
+      "star map vintage",
+      "milky way stars",
+      "starry sky timelapse"
+    ],
+    "id": 115,
+    "generated": true
   }
 ]
