@@ -1068,5 +1068,16 @@
     "instagram_id": "18030881777977174",
     "hook": "This meteor shower is named after something that doesn't exist.",
     "trend": "Quadrantid meteor shower peaks January 3–4"
+  },
+  {
+    "id": 116,
+    "title": "Mars Rover Teams Once Lived on a Longer Day",
+    "category": "Space",
+    "date": "2026-12-27",
+    "youtube_id": "txParhzCLNo",
+    "facebook_id": "1133857033017377",
+    "instagram_id": null,
+    "hook": "Curiosity's record: 5,112 days. Except they're not days.",
+    "trend": "Curiosity becomes longest-running Mars rover"
   }
 ]

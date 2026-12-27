@@ -3311,5 +3311,44 @@
     ],
     "id": 115,
     "generated": true
+  },
+  {
+    "trend": "Curiosity becomes longest-running Mars rover",
+    "category": "Space",
+    "hook": "Curiosity's record: 5,112 days. Except they're not days.",
+    "beats": [
+      "A Martian day is called a sol. It lasts 24 hours and 39 minutes.",
+      "Mars rover teams have lived on Mars time, so their schedules slid about 40 minutes every day.",
+      "Curiosity just passed Opportunity's record of sols, which works out to over 14 Earth years."
+    ],
+    "stat": {
+      "big": "24h 39m",
+      "label": "One Martian day, a sol"
+    },
+    "question": "Could you live on a 24h 39m day?",
+    "title": "Mars Rover Teams Once Lived on a Longer Day",
+    "tags": [
+      "mars",
+      "curiosity",
+      "nasa",
+      "space"
+    ],
+    "source": "NASA / Jet Propulsion Laboratory (Curiosity longest-operating surface mission, Dec 23, 2026)",
+    "emoji": [
+      "🔴",
+      "🕐",
+      "😴",
+      "🏆",
+      "🤔"
+    ],
+    "footage": [
+      "mars rover desert",
+      "mars planet rotating",
+      "alarm clock night",
+      "rover tracks sand",
+      "astronaut looking sky"
+    ],
+    "id": 116,
+    "generated": true
   }
 ]

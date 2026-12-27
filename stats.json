@@ -4144,7 +4144,7 @@
     },
     "2026-12-27": {
      "yt": {
-      "views": 587,
+      "views": 588,
       "likes": 8,
       "comments": 0,
       "duration": "PT28S"
@@ -10734,7 +10734,7 @@
     },
     "2026-12-27": {
      "yt": {
-      "views": 146,
+      "views": 147,
       "likes": 1,
       "comments": 0,
       "duration": "PT23S"
@@ -11068,7 +11068,7 @@
     },
     "2026-12-27": {
      "yt": {
-      "views": 188,
+      "views": 192,
       "likes": 0,
       "comments": 0,
       "duration": "PT31S"
@@ -11102,7 +11102,7 @@
     },
     "2026-12-27": {
      "yt": {
-      "views": 142,
+      "views": 148,
       "likes": 0,
       "comments": 0,
       "duration": "PT23S"
@@ -11128,8 +11128,8 @@
     },
     "2026-12-27": {
      "yt": {
-      "views": 720,
-      "likes": 4,
+      "views": 789,
+      "likes": 5,
       "comments": 0,
       "duration": "PT27S"
      }
@@ -11154,7 +11154,7 @@
     },
     "2026-12-27": {
      "yt": {
-      "views": 48,
+      "views": 56,
       "likes": 0,
       "comments": 0,
       "duration": "PT29S"
@@ -11169,6 +11169,24 @@
    "date": "2026-12-27",
    "hook": "This meteor shower is named after something that doesn't exist.",
    "trend": "Quadrantid meteor shower peaks January 3–4",
+   "history": {
+    "2026-12-27": {
+     "yt": {
+      "views": 154,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT27S"
+     }
+    }
+   }
+  },
+  "116_2026-12-27": {
+   "id": 116,
+   "title": "Mars Rover Teams Once Lived on a Longer Day",
+   "category": "Space",
+   "date": "2026-12-27",
+   "hook": "Curiosity's record: 5,112 days. Except they're not days.",
+   "trend": "Curiosity becomes longest-running Mars rover",
    "history": {
     "2026-12-27": {
      "yt": {
