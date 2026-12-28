@@ -3350,5 +3350,44 @@
     ],
     "id": 116,
     "generated": true
+  },
+  {
+    "trend": "NASA Hubble cracks egg-shaped dwarf planet's interior",
+    "category": "Space",
+    "hook": "NASA just cracked an egg-shaped planet. Why egg?",
+    "beats": [
+      "Haumea spins once every 3.9 hours, faster than any other known dwarf planet.",
+      "That wild spin stretched it out, so it's about twice as wide as it is tall.",
+      "Hubble tracked its two moons for 20 years: an icy mantle wraps a rocky core."
+    ],
+    "stat": {
+      "big": "3.9 hours",
+      "label": "One full spin of Haumea"
+    },
+    "question": "What would you name a day that short?",
+    "title": "The Egg-Shaped Dwarf Planet That Spins Every 4 Hours",
+    "tags": [
+      "haumea",
+      "dwarfplanet",
+      "hubble",
+      "space"
+    ],
+    "source": "NASA Science: Hubble Data Helps Crack Egg-Shaped Dwarf Planet's Interior (Dec 21, 2026)",
+    "emoji": [
+      "🥚",
+      "🌀",
+      "📏",
+      "🔭",
+      "🤔"
+    ],
+    "footage": [
+      "egg cracking yolk",
+      "spinning planet space",
+      "egg shape closeup",
+      "telescope night sky",
+      "clock time lapse"
+    ],
+    "id": 117,
+    "generated": true
   }
 ]
