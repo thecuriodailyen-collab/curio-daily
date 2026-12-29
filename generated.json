@@ -3428,5 +3428,44 @@
     ],
     "id": 118,
     "generated": true
+  },
+  {
+    "trend": "New Year's Eve countdown to 2027",
+    "category": "History",
+    "hook": "September means seven. So why is it month nine?",
+    "beats": [
+      "The old Roman calendar started in March, so September really was the seventh month.",
+      "January and February were added later, pushing every month two spots down the list.",
+      "Julius Caesar's calendar made January 1 the new year in 45 BC, and it stuck."
+    ],
+    "stat": {
+      "big": "2 months",
+      "label": "Off from the Latin names"
+    },
+    "question": "Which month name surprised you most?",
+    "title": "Why September Is Month 9 But Means Seven",
+    "tags": [
+      "newyear",
+      "calendar",
+      "romans",
+      "history"
+    ],
+    "source": "Encyclopaedia Britannica (Roman calendar, Julian calendar)",
+    "emoji": [
+      "📅",
+      "🏛️",
+      "➕",
+      "🎆",
+      "🤔"
+    ],
+    "footage": [
+      "calendar pages flipping",
+      "roman colosseum",
+      "old calendar pages",
+      "fireworks new year",
+      "person thinking calendar"
+    ],
+    "id": 119,
+    "generated": true
   }
 ]
