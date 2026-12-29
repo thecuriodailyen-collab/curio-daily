@@ -3389,5 +3389,44 @@
     ],
     "id": 117,
     "generated": true
+  },
+  {
+    "trend": "Times Square New Year's Eve ball drop",
+    "category": "History",
+    "hook": "The New Year's ball drop was built for sailors.",
+    "beats": [
+      "The first time ball went up in 1833 on a roof in Greenwich, England.",
+      "It dropped at 1 p.m. every day so ship captains could set their clocks.",
+      "Around 150 were built worldwide. Times Square's 1907 ball copied the idea."
+    ],
+    "stat": {
+      "big": "1833",
+      "label": "first time ball, Greenwich"
+    },
+    "question": "Did you know the ball drop started with ships?",
+    "title": "The Ball Drop Was Invented for Sailors, Not Parties",
+    "tags": [
+      "newyearseve",
+      "history",
+      "timeball",
+      "navigation"
+    ],
+    "source": "Times Square Alliance (timessquarenyc.org) and Royal Museums Greenwich",
+    "emoji": [
+      "🎆",
+      "⚓",
+      "🕐",
+      "🌍",
+      "🗽"
+    ],
+    "footage": [
+      "new years eve ball",
+      "sailing ship ocean",
+      "old ship clock",
+      "observatory building",
+      "times square night"
+    ],
+    "id": 118,
+    "generated": true
   }
 ]
