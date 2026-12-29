@@ -3467,5 +3467,44 @@
     ],
     "id": 119,
     "generated": true
+  },
+  {
+    "trend": "SpaceX Starship's first full rocket recovery",
+    "category": "Space",
+    "hook": "Starship just landed itself. Why didn't it melt?",
+    "beats": [
+      "Re-entry heat isn't mostly friction. Air in front gets squeezed so hard it glows as plasma.",
+      "Coming back from orbit at about 17,500 mph, air can't move aside, so it piles up and gets extremely hot.",
+      "Blunt shapes and heat shields push that burning shock wave away, so most of the heat stays in the air."
+    ],
+    "stat": {
+      "big": "17,500",
+      "label": "mph speed at re-entry"
+    },
+    "question": "Did you think friction caused the heat?",
+    "title": "Re-entry Heat Isn't Friction. It's Squeezed Air",
+    "tags": [
+      "starship",
+      "space",
+      "reentry",
+      "physics"
+    ],
+    "source": "NASA (atmospheric re-entry and heat shield explainers)",
+    "emoji": [
+      "🚀",
+      "🔥",
+      "💨",
+      "🛡️",
+      "🤔"
+    ],
+    "footage": [
+      "rocket landing",
+      "spacecraft reentry fire",
+      "fire plasma glow",
+      "heat shield capsule",
+      "astronaut looking up"
+    ],
+    "id": 120,
+    "generated": true
   }
 ]

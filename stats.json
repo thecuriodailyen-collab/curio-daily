@@ -12812,7 +12812,7 @@
     },
     "2026-12-29": {
      "yt": {
-      "views": 191,
+      "views": 193,
       "likes": 0,
       "comments": 0,
       "duration": "PT31S"
@@ -13014,7 +13014,7 @@
     },
     "2026-12-29": {
      "yt": {
-      "views": 145,
+      "views": 151,
       "likes": 2,
       "comments": 0,
       "duration": "PT27S"
@@ -13040,7 +13040,7 @@
     },
     "2026-12-29": {
      "yt": {
-      "views": 364,
+      "views": 369,
       "likes": 0,
       "comments": 0,
       "duration": "PT23S"
@@ -13058,7 +13058,7 @@
    "history": {
     "2026-12-29": {
      "yt": {
-      "views": 29,
+      "views": 34,
       "likes": 0,
       "comments": 0,
       "duration": "PT24S"
@@ -13076,10 +13076,28 @@
    "history": {
     "2026-12-29": {
      "yt": {
-      "views": 0,
+      "views": 35,
       "likes": 0,
       "comments": 0,
       "duration": "PT23S"
+     }
+    }
+   }
+  },
+  "120_2026-12-29": {
+   "id": 120,
+   "title": "Re-entry Heat Isn't Friction. It's Squeezed Air",
+   "category": "Space",
+   "date": "2026-12-29",
+   "hook": "Starship just landed itself. Why didn't it melt?",
+   "trend": "SpaceX Starship's first full rocket recovery",
+   "history": {
+    "2026-12-29": {
+     "yt": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT27S"
      }
     }
    }
