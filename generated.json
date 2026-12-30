@@ -3506,5 +3506,44 @@
     ],
     "id": 120,
     "generated": true
+  },
+  {
+    "trend": "New Year's Eve fireworks tomorrow night",
+    "category": "Science",
+    "hook": "Why is blue the hardest firework color?",
+    "beats": [
+      "Fireworks get their colors from metal salts. Strontium burns red, barium green, and copper blue.",
+      "Blue comes from copper chloride, a fragile molecule that forms inside the burning firework.",
+      "Too hot, and it breaks apart, so the blue fades to white. Makers must hit a narrow temperature window."
+    ],
+    "stat": {
+      "big": "Blue",
+      "label": "hardest firework color to make"
+    },
+    "question": "What's your favorite firework color?",
+    "title": "Why Blue Is the Hardest Firework Color to Make",
+    "tags": [
+      "fireworks",
+      "newyearseve",
+      "chemistry",
+      "color"
+    ],
+    "source": "USGS (minerals that color fireworks); University of Charleston chemistry",
+    "emoji": [
+      "🎆",
+      "🧪",
+      "🔥",
+      "🔵",
+      "💬"
+    ],
+    "footage": [
+      "fireworks night sky",
+      "metal sparks burning",
+      "colorful flames closeup",
+      "blue fireworks exploding",
+      "new year fireworks crowd"
+    ],
+    "id": 121,
+    "generated": true
   }
 ]
