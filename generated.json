@@ -3545,5 +3545,44 @@
     ],
     "id": 121,
     "generated": true
+  },
+  {
+    "trend": "Public Domain Day on New Year's Day",
+    "category": "History",
+    "hook": "Dracula turns free on New Year's Day. Why?",
+    "beats": [
+      "Under US law, older works stay copyrighted for 95 years, ending on December 31 of that year.",
+      "So every January 1, works published 95 years earlier become free for anyone to copy, adapt and sell.",
+      "On January 1, 2027, that means 1931: the original Dracula and Frankenstein films, City Lights, and the song As Time Goes By."
+    ],
+    "stat": {
+      "big": "95",
+      "label": "years of US copyright"
+    },
+    "question": "Which old classic would you remake for free?",
+    "title": "Why Dracula and Frankenstein Became Free on New Year's Day",
+    "tags": [
+      "publicdomain",
+      "newyear",
+      "movies",
+      "copyright"
+    ],
+    "source": "Duke University Center for the Study of the Public Domain (US Copyright Office rules)",
+    "emoji": [
+      "🧛",
+      "⏳",
+      "🗓️",
+      "🎬",
+      "💭"
+    ],
+    "footage": [
+      "gothic castle night",
+      "old film reel",
+      "calendar page turning",
+      "vintage movie projector",
+      "old library books"
+    ],
+    "id": 122,
+    "generated": true
   }
 ]

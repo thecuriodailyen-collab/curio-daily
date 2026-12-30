@@ -9500,7 +9500,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 185,
+      "views": 187,
       "likes": 1,
       "comments": 0,
       "duration": "PT30S"
@@ -9890,7 +9890,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 446,
+      "views": 447,
       "likes": 3,
       "comments": 0,
       "duration": "PT26S"
@@ -13560,7 +13560,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 429,
+      "views": 432,
       "likes": 4,
       "comments": 0,
       "duration": "PT24S"
@@ -13684,7 +13684,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 196,
+      "views": 198,
       "likes": 0,
       "comments": 0,
       "duration": "PT31S"
@@ -13842,7 +13842,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 58,
+      "views": 63,
       "likes": 0,
       "comments": 0,
       "duration": "PT29S"
@@ -13884,7 +13884,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 161,
+      "views": 162,
       "likes": 0,
       "comments": 0,
       "duration": "PT27S"
@@ -13960,7 +13960,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 373,
+      "views": 375,
       "likes": 0,
       "comments": 0,
       "duration": "PT23S"
@@ -14038,7 +14038,7 @@
     },
     "2026-12-30": {
      "yt": {
-      "views": 74,
+      "views": 89,
       "likes": 0,
       "comments": 0,
       "duration": "PT27S"
@@ -14056,10 +14056,28 @@
    "history": {
     "2026-12-30": {
      "yt": {
-      "views": 0,
+      "views": 136,
       "likes": 0,
       "comments": 0,
       "duration": "PT25S"
+     }
+    }
+   }
+  },
+  "122_2026-12-30": {
+   "id": 122,
+   "title": "Why Dracula and Frankenstein Became Free on New Year's Day",
+   "category": "History",
+   "date": "2026-12-30",
+   "hook": "Dracula turns free on New Year's Day. Why?",
+   "trend": "Public Domain Day on New Year's Day",
+   "history": {
+    "2026-12-30": {
+     "yt": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT32S"
      }
     }
    }
