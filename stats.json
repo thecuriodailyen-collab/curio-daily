@@ -5392,7 +5392,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 588,
+      "views": 589,
       "likes": 8,
       "comments": 0,
       "duration": "PT28S"
@@ -9394,7 +9394,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 90,
+      "views": 92,
       "likes": 4,
       "comments": 0,
       "duration": "PT17S"
@@ -14178,7 +14178,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 898,
+      "views": 899,
       "likes": 10,
       "comments": 0,
       "duration": "PT27S"
@@ -14556,7 +14556,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 199,
+      "views": 200,
       "likes": 0,
       "comments": 0,
       "duration": "PT31S"
@@ -14738,7 +14738,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 66,
+      "views": 83,
       "likes": 0,
       "comments": 0,
       "duration": "PT29S"
@@ -14788,7 +14788,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 162,
+      "views": 164,
       "likes": 0,
       "comments": 0,
       "duration": "PT27S"
@@ -14948,7 +14948,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 35,
+      "views": 34,
       "likes": 0,
       "comments": 0,
       "duration": "PT23S"
@@ -14982,7 +14982,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 89,
+      "views": 90,
       "likes": 0,
       "comments": 0,
       "duration": "PT27S"
@@ -15008,7 +15008,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 144,
+      "views": 146,
       "likes": 0,
       "comments": 0,
       "duration": "PT25S"
@@ -15034,7 +15034,7 @@
     },
     "2026-12-31": {
      "yt": {
-      "views": 15,
+      "views": 47,
       "likes": 2,
       "comments": 0,
       "duration": "PT32S"
@@ -15052,10 +15052,28 @@
    "history": {
     "2026-12-31": {
      "yt": {
-      "views": 0,
+      "views": 121,
       "likes": 0,
       "comments": 0,
       "duration": "PT28S"
+     }
+    }
+   }
+  },
+  "124_2026-12-31": {
+   "id": 124,
+   "title": "The New Year's Eve Star Shows You 2018",
+   "category": "Space",
+   "date": "2026-12-31",
+   "hook": "Tonight's New Year star is showing you the past.",
+   "trend": "Sirius peaks at midnight on New Year's Eve",
+   "history": {
+    "2026-12-31": {
+     "yt": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration": "PT26S"
      }
     }
    }

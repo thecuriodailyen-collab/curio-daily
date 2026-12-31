@@ -3623,5 +3623,44 @@
     ],
     "id": 123,
     "generated": true
+  },
+  {
+    "trend": "Sirius peaks at midnight on New Year's Eve",
+    "category": "Space",
+    "hook": "Tonight's New Year star is showing you the past.",
+    "beats": [
+      "Sirius, the brightest star in the night sky, is 8.6 light-years away from Earth.",
+      "Light takes 8.6 years to cross that gap. So the glow you see left Sirius around 2018.",
+      "Sirius looks so bright because it's close and gives off about 25 times the Sun's light."
+    ],
+    "stat": {
+      "big": "8.6 yrs",
+      "label": "Sirius light's travel time"
+    },
+    "question": "What were you doing in 2018?",
+    "title": "The New Year's Eve Star Shows You 2018",
+    "tags": [
+      "sirius",
+      "newyear",
+      "stars",
+      "astronomy"
+    ],
+    "source": "NASA Science (Sirius facts) and Britannica",
+    "emoji": [
+      "🎆",
+      "⭐",
+      "⏳",
+      "☀️",
+      "💬"
+    ],
+    "footage": [
+      "starry night sky",
+      "bright star twinkling",
+      "time lapse night sky",
+      "sun shining space",
+      "fireworks night sky"
+    ],
+    "id": 124,
+    "generated": true
   }
 ]
