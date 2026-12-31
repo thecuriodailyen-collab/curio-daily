@@ -3584,5 +3584,44 @@
     ],
     "id": 122,
     "generated": true
+  },
+  {
+    "trend": "Artemis III rocket fueling test at launch pad",
+    "category": "Space",
+    "hook": "NASA's giant moon rocket isn't painted orange.",
+    "beats": [
+      "The orange is spray-on foam insulation. It starts out canary yellow.",
+      "Sunlight's ultraviolet rays slowly \"tan\" the foam, just like skin, turning it orange.",
+      "The foam keeps liquid hydrogen fuel at minus 423°F. Skipping paint also saves up to 1,000 pounds."
+    ],
+    "stat": {
+      "big": "-423°F",
+      "label": "Temperature of the rocket's liquid hydrogen"
+    },
+    "question": "Did you think the rocket was painted orange?",
+    "title": "Why NASA's Moon Rocket Is Orange (It's Not Paint)",
+    "tags": [
+      "rocket",
+      "artemis",
+      "nasa",
+      "space"
+    ],
+    "source": "NASA (SLS Reference Guide and Artemis III thermal protection article)",
+    "emoji": [
+      "🚀",
+      "🟡",
+      "☀️",
+      "🧊",
+      "🤔"
+    ],
+    "footage": [
+      "rocket launch pad",
+      "rocket foam insulation",
+      "sunlight rocket sky",
+      "liquid nitrogen smoke",
+      "rocket night launch"
+    ],
+    "id": 123,
+    "generated": true
   }
 ]
