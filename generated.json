@@ -3662,5 +3662,44 @@
     ],
     "id": 124,
     "generated": true
+  },
+  {
+    "trend": "New Year's Day 2027",
+    "category": "History",
+    "hook": "Happy New Year! In 1751, it wasn't.",
+    "beats": [
+      "Until 1752, England and its American colonies started the legal year on March 25, not January 1.",
+      "So 1751 began in March and ended on December 31, lasting only 282 days.",
+      "Then September 2, 1752 was followed by September 14. Eleven days vanished from the calendar."
+    ],
+    "stat": {
+      "big": "282",
+      "label": "days in the year 1751"
+    },
+    "question": "Would you have joined the 'give us our days' protest?",
+    "title": "The Year That Was Only 282 Days Long",
+    "tags": [
+      "newyear",
+      "calendar",
+      "history",
+      "2027"
+    ],
+    "source": "Connecticut State Library: 1752 Calendar Change (also History Today, Calendar (New Style) Act 1750)",
+    "emoji": [
+      "🎆",
+      "📅",
+      "✂️",
+      "🗓️",
+      "🤔"
+    ],
+    "footage": [
+      "fireworks new year",
+      "old calendar pages",
+      "colonial town street",
+      "flipping calendar pages",
+      "confetti celebration"
+    ],
+    "id": 125,
+    "generated": true
   }
 ]
