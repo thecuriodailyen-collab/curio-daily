@@ -3701,5 +3701,44 @@
     ],
     "id": 125,
     "generated": true
+  },
+  {
+    "trend": "Venus at peak visibility this weekend",
+    "category": "Space",
+    "hook": "Venus looks like a half-Moon this weekend. Why?",
+    "beats": [
+      "Venus orbits the Sun inside Earth's orbit, so we see its lit side change, just like Moon phases.",
+      "In 1610, Galileo saw Venus go through a full set of phases, helping prove planets orbit the Sun.",
+      "Venus looks biggest when it's a thin crescent, because that's when it's closest to Earth."
+    ],
+    "stat": {
+      "big": "1610",
+      "label": "year Galileo saw Venus's phases"
+    },
+    "question": "Have you ever spotted Venus before sunrise?",
+    "title": "Venus Has Phases Like the Moon, and Galileo Saw Them",
+    "tags": [
+      "venus",
+      "galileo",
+      "planets",
+      "skywatching"
+    ],
+    "source": "NASA Science (Venus facts) and Encyclopaedia Britannica (Galileo and the phases of Venus)",
+    "emoji": [
+      "🌗",
+      "🪐",
+      "🔭",
+      "🌙",
+      "🌅"
+    ],
+    "footage": [
+      "venus planet sky",
+      "moon phases night",
+      "telescope stargazing",
+      "crescent moon sky",
+      "sunrise morning sky"
+    ],
+    "id": 126,
+    "generated": true
   }
 ]

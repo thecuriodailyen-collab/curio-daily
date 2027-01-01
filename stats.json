@@ -15884,7 +15884,7 @@
     },
     "2027-01-01": {
      "yt": {
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "comments": 0,
       "duration": "PT23S"
@@ -15926,7 +15926,7 @@
     },
     "2027-01-01": {
      "yt": {
-      "views": 95,
+      "views": 96,
       "likes": 0,
       "comments": 0,
       "duration": "PT27S"
@@ -15960,7 +15960,7 @@
     },
     "2027-01-01": {
      "yt": {
-      "views": 148,
+      "views": 149,
       "likes": 0,
       "comments": 0,
       "duration": "PT25S"
@@ -15994,7 +15994,7 @@
     },
     "2027-01-01": {
      "yt": {
-      "views": 50,
+      "views": 60,
       "likes": 2,
       "comments": 0,
       "duration": "PT32S"
@@ -16020,7 +16020,7 @@
     },
     "2027-01-01": {
      "yt": {
-      "views": 129,
+      "views": 132,
       "likes": 0,
       "comments": 0,
       "duration": "PT28S"
@@ -16046,7 +16046,7 @@
     },
     "2027-01-01": {
      "yt": {
-      "views": 83,
+      "views": 111,
       "likes": 0,
       "comments": 0,
       "duration": "PT26S"
@@ -16064,10 +16064,28 @@
    "history": {
     "2027-01-01": {
      "yt": {
+      "views": 72,
+      "likes": 1,
+      "comments": 0,
+      "duration": "PT31S"
+     }
+    }
+   }
+  },
+  "126_2027-01-01": {
+   "id": 126,
+   "title": "Venus Has Phases Like the Moon, and Galileo Saw Them",
+   "category": "Space",
+   "date": "2027-01-01",
+   "hook": "Venus looks like a half-Moon this weekend. Why?",
+   "trend": "Venus at peak visibility this weekend",
+   "history": {
+    "2027-01-01": {
+     "yt": {
       "views": 0,
       "likes": 0,
       "comments": 0,
-      "duration": "PT31S"
+      "duration": "PT27S"
      }
     }
    }
