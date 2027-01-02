@@ -3740,5 +3740,44 @@
     ],
     "id": 126,
     "generated": true
+  },
+  {
+    "trend": "Luna 1 launch anniversary, January 2",
+    "category": "Space",
+    "hook": "This Moon mission missed. It made history anyway.",
+    "beats": [
+      "On January 2, 1959, Luna 1 aimed to hit the Moon. It missed by about 3,700 miles.",
+      "But it was fast enough to escape Earth's gravity, and it became the first human-made object to orbit the Sun.",
+      "Hours after launch it released one kilogram of sodium gas, making a glowing artificial comet for tracking."
+    ],
+    "stat": {
+      "big": "3,700 mi",
+      "label": "how far it missed the Moon"
+    },
+    "question": "Would you call a miss like that a failure?",
+    "title": "The Moon Probe That Missed and Became a Planet",
+    "tags": [
+      "moon",
+      "spacerace",
+      "history",
+      "anniversary"
+    ],
+    "source": "NASA Space Science Data Coordinated Archive (NSSDCA), Luna 1 entry",
+    "emoji": [
+      "🌙",
+      "🚀",
+      "🪐",
+      "☄️",
+      "💬"
+    ],
+    "footage": [
+      "full moon close",
+      "rocket launch night",
+      "planet orbiting sun",
+      "glowing comet space",
+      "moon night sky"
+    ],
+    "id": 127,
+    "generated": true
   }
 ]
